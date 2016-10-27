@@ -112,3 +112,32 @@ Opal offers many configuration possibilities (see Opal documentation for more de
 *Others are accessible from the web application interface (located at ```https://<host>:8443```)
 
 # INSTALLING R SERVER
+
+The R server consists of several pieces of software:
+• ```R``` is the R language interpreter,
+• ```Rserve``` is an R package that allows to start an R session from a distant connection,
+• ```R Server Admin``` is a Java-based application that allows to start and stop ```Rserve``` from a distant connection.
+
+The latest R server installation recommendations are available online in the [R Server Installation Guide](https://wiki.obiba.org/display/OPALDOC/R+Server+Installation+Guide).
+
+## SOFTWARE REQUIREMENTS
+
+| Software| Suggested Version| Use| Installation/Configuration|
+| ------------- | ------------- | ------------- | ------------- |
+| Java Runtime Environment| JRE 8.x  | Java runtime environment - needed to run Opal |[JRE 8 Ubuntu Installation Guide]() |
+| R| >= 3.1.x| Statistical analysis engine| [R CRAN](http://cran.r-project.org/)|
+
+## INSTALLATION OF R SERVER
+A Debian package is provided to conveniently install all the softwares required to build an R server that is ready to be used by Opal.
+The default R provided by the Linux distribution is not the latest one: the R Debian repository is to be added first.
+
+    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9
+    echo 'deb https://cran.rstudio.com/bin/linux/ubuntu trusty/' | sudo tee /etc/apt/sources.list.d/cran.list
+    sudo apt-get update
+
+Then the R server installation is performed using the following commands:
+
+    sudo apt-get install opal-rserver
+    sudo service rserver restart
+
+Once done, the R server should be up and running. Default settings are usually enough for Opal to connect to this server.
