@@ -62,3 +62,6 @@ project.
 |   |  |
 | ------------- | ------------- |
 | 1. Go to the test project page, _tables_ section and click on the ```LifeLines``` table you created previously,  |  ![plane](https://cloud.githubusercontent.com/assets/8521654/19775156/6a409ff6-9c67-11e6-9a2d-1640005796c1.png) |
+| 1. Go to the test project page, _tables_ section and click on the ```LifeLines``` table you created previously,  |  ![image](https://cloud.githubusercontent.com/assets/8521654/19775341/06a9320e-9c68-11e6-9976-d881a7645866.png) |
+
+
