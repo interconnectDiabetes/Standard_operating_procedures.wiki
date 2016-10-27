@@ -1,4 +1,4 @@
-# 1 SETTING UP AN OPAL AND AN R SERVER
+#SETTING UP AN OPAL AND AN R SERVER
 
 This section explains in details how to install and configure both Opal, R and a database application.
 Opal will be used as the core data warehouse in your installation. Opal provides all the necessary tools to import, transform and describe data. Note that Opal is not a database: Opal needs to connect to a database application to store its data.
@@ -7,3 +7,24 @@ R provides a software environment for statistical computing and graphics. R will
 The instructions given assume that Opal, R and the database servers will be deployed on Ubuntu 14.04 LTS. These applications can also be installed on other Debian-like Linux distributions (Debian 7 for instance). Packages for Fedora-like Linux distributions (Fedora, CentOS 6 or 7) are also available: alternative installation instructions for these systems are provided as reference to the relevant installation guides.
 
 Most of the following instructions and related information are taken from [Opal Server Administrator Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Server+Administrator+Guide). Please refer to this online documentation for updated information.
+
+##HARDWARE REQUIREMENTS
+Although it is possible to install Opal, R and the database applications on different machines, this documentation assumes that these different software will be installed on the same host. As a consequence the hardware requirements must satisfy the combination of these three applications.
+
+| Component  | Requirement |
+| ------------- | ------------- |
+| CPU  | Recent server-grade or high-end consumer-grade processor  |
+| Memory (RAM)  | 8GB required, >= 16GB recommended  |
+| Disk space| 10GB of free disk space required*|
+
+_* The required disk space varies in function of the number of participants (and variables) in the datasets. For most studies it is recommended to have 50GB unless this is prohibitively expensive._
+
+Note that R is a single-threaded application and having CPUs with multi-cores will not make R computations faster: the performance of a single CPU core should be as good as possible.
+Note also that R works in memory, then make sure the server has enough RAM for satisfying R needs without affecting too much the other applications. The recommended RAM size then should be adjusted depending on the size of the datasets and the type of statistical analysis that will be conducted (and the number of researchers running analysis simultaneously).
+
+## INSTALLING OPAL SERVER
+This section is about installing both Opal and an associated database application.
+
+### Software Requirements
+The following softwares must be installed on your server before you install Opal.
+Note: At least one database management system must be installed. It can be either MongoDB, MySQL or both. Unless you have specific needs or constraints, MongoDB is recommended.
