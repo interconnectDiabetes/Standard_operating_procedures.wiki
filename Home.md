@@ -25,7 +25,7 @@ Note also that R works in memory, then make sure the server has enough RAM for s
 ## INSTALLING OPAL SERVER
 This section is about installing both Opal and an associated database application.
 
-### Software Requirements
+### SOFTWARE REQUIREMENTS
 The following softwares must be installed on your server before you install Opal.
 
 **Note:** At least one database management system must be installed. It can be either [MongoDB](https://www.mongodb.com/), [MySQL](https://www.mysql.com/) or both. Unless you have specific needs or constraints, MongoDB is recommended.
@@ -36,7 +36,7 @@ The following softwares must be installed on your server before you install Opal
 | MySQL| >= 5.5.x  | Databasemanagement system - stores data imported into Opal | [MySQL Database Configuration] (https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQL)|
 | MongoDB| >= 2.6.x  |Databasemanagement system - stores data imported into Opal |[MongoDB Database](https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MongoDB) |
 
-**1. Installation of Java**
+#### INSTALLATION OF JAVA
 
 Using _apt_, you can install Java 8 via the following sequence of commands:
 
@@ -46,11 +46,11 @@ Using _apt_, you can install Java 8 via the following sequence of commands:
 
 Alternatively download [Oracle Java RPM package](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
-**2. Installation of the Database**
+#### INSTALLATION OF THE DATABASE
 
 One database server is required for Opal server to be able to operate. It is your choice to install MySQL or MongoDB. Due to the data schema used by Opal for storing data in the database, MongoDB is known to be better for large datasets.
 
-**MongoDB installation [recommended]**
+###### MONGODB INSTALLATION [RECOMMENDED]
 
 MongoDB is the recommended database engine.
 See detailed [MongoDB Ubuntu Installation Guide](https://docs.mongodb.com/master/tutorial/install-mongodb-on-ubuntu/) that can be summarized as follows:
@@ -62,7 +62,7 @@ See detailed [MongoDB Ubuntu Installation Guide](https://docs.mongodb.com/master
 
 Alternatively see [MongoDB RedHat/CentOS Installation Guide](http://docs.mongodb.org/master/tutorial/install-mongodb-on-red-hat/).
 
-**Installation of MySQL**
+##### MYSQL INSTALLATION
 
 MySQL database server can be installed using the following _apt_ command:
 
@@ -72,7 +72,7 @@ Alternatively see [MySQL RPM Repository](http://dev.mysql.com/doc/mysql-repo-exc
 
 Finalise the installation by following the recommended [MySQL server configuration](https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQLServerConfiguration).
 
-### Installation of Opal
+### INSTALLATION OF OPAL
 
 Latest Opal server installation recommendations are available online in the [Opal Installation
 Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Installation+Guide).
