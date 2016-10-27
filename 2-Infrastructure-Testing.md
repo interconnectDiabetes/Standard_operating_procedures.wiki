@@ -64,3 +64,18 @@ window,
    * Enter test in the name field,
    * Select the database you created previously as the project’s data store,
    * Save the project.
+
+Then import data into this project.
+
+1. Go to the test project page, _tables_ section,
+2. Click on the "Import" button to open the "Import Data" window.
+3. For the "Data Format" drop-down, select "SPSS" option and click on the "Next" button.
+4. Under "Data File", click "Browse" to select (tick) the ```LifeLines.sav``` file, then click on "Select".
+5. Click on the "Next" button so that you skip the "Configure data import" step.
+6. Tick the checkbox to the left of the ```LifeLines``` table and click on the "Next" button.
+7. You can review the data for the table ```LifeLines``` to be imported, then click on the "Next" button.
+8. Keep the default setting for data file archiving and click on the "Finish" button.
+
+You can follow the import task progress by going to the tasks section of the project page. Once
+importation is completed successfully, the ```LifeLines``` table should appear in the tables section
+of the project page.
