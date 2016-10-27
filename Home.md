@@ -44,5 +44,35 @@ Using _apt_, you can install Java 8 via the following sequence of commands:
     sudo apt-get update
     sudo apt-get install oracle-java8-installer
 
-Alternatively download Oracle Java RPM package.
+Alternatively download [Oracle Java RPM package](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+
+**1. Installation of the Database**
+
+One database server is required for Opal server to be able to operate. It is your choice to install
+MySQL or MongoDB. Due to the data schema used by Opal for storing data in the database,
+MongoDB is known to be better for large datasets.
+
+**MongoDB installation [recommended]**
+
+MongoDB is the recommended database engine.
+See detailed [MongoDB Ubuntu Installation Guide](https://docs.mongodb.com/master/tutorial/install-mongodb-on-ubuntu/) that can be summarized as follows:
+
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+    echo 'deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse' | sudo tee /etc/apt/sources.list.d/mongodb.list
+    sudo apt-get update
+    sudo apt-get install -y mongodb-org
+
+Alternatively see [MongoDB RedHat/CentOS Installation Guide](http://docs.mongodb.org/master/tutorial/install-mongodb-on-red-hat/).
+
+**Installation of MySQL**
+
+MySQL database server can be installed using the following _apt_ command:
+
+    sudo apt-get install mysql-server
+
+Alternatively see [MySQL RPM Repository](http://dev.mysql.com/doc/mysql-repo-excerpt/5.6/en/linux-installation-yum-repo.html) instructions.
+
+Finalise the installation by following the recommended [MySQL server configuration](https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQLServerConfiguration).
+
+### Installation of Opal
 
