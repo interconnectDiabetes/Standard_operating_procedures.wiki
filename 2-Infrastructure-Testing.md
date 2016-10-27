@@ -36,7 +36,6 @@ Then databases registration is done as follows:
 your choice (“SQL” or “MongoDB”).
 4. Input information for the database: provide the name of the database along with
 connection information (URL, username and password) and save the settings.
-Page 9
 5. Do the same for the “Data Databases” (the database URL must be different from the one
 for the identifiers).
 
@@ -48,8 +47,20 @@ From the "Dashboard" page, click on "Manage Files":
 
 1. Navigate to the directory where the data file will be uploaded.
 2. Click on the "Upload" button; this will open a "File Upload" window which allows you to select a file to upload from your computer.
-3. Click on "Choose File" and select the LifeLines.sav file you have saved at section 2.1. Once done, click on the "Upload" button.
+3. Click on "Choose File" and select the LifeLines.sav file you have saved previously. Once done, click on the "Upload" button.
+
 ___
 Since LifeLines.sav is an SPSS file, it includes both the data dictionary (i.e. variable coding and
 labels) and the participant data.
 ___
+
+## CREATE A PROJECT AND IMPORT DATA
+
+In Opal, a project is the workspace for managing data. It is required to create a project before importing data into Opal.
+
+1. Go to the "Projects" page.
+2. Add a Project by clicking on the "Add Project" button. Then, in the "Add Project" popup
+window,
+   * Enter test in the name field,
+   * Select the database you created previously as the project’s data store,
+   * Save the project.
