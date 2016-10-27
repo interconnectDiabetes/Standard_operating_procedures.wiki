@@ -105,3 +105,20 @@ The following R script should be executed without errors (make sure to change in
     opal.execute(o,'summary(D)')
     # Terminate the remote R session
     opal.logout(o)
+
+The expected output result from the data frame summary command is:
+
+GESLACHT GEWICHT 	LENGTE HEALTH17A1 HEALTH17B1 HEALTH17D1
+1:2551 	Min. : 31.00 Min. :144.2 1: 425 1: 0 1:4666
+2:2473 1st Qu.: 66.94 1st Qu.:172.2 2:4599 2:5024 2: 0
+Median : 76.08 Median :178.5 3: 0 3: 150
+Mean : 76.20 Mean :178.6 4: 0 4: 208
+3rd Qu.: 85.42 3rd Qu.:184.9 5: 0
+Max. :130.68 Max. :210.5
+DBPa SMK11 SMK31 SMK4A1 SMK4A21
+Min. : 39.00 1: 997 1: 811 Min. : 0.000 1: 708
+1st Qu.: 71.00 2:4027 2:4213 1st Qu.: 0.000 2: 58
+Median : 80.00 Median : 2.000 3:4258
+Mean : 79.78 Mean : 3.915
+3rd Qu.: 88.00 3rd Qu.: 7.000
+Max. :126.00 Max. :24.000
