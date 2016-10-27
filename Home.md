@@ -46,11 +46,9 @@ Using _apt_, you can install Java 8 via the following sequence of commands:
 
 Alternatively download [Oracle Java RPM package](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
-**1. Installation of the Database**
+**2. Installation of the Database**
 
-One database server is required for Opal server to be able to operate. It is your choice to install
-MySQL or MongoDB. Due to the data schema used by Opal for storing data in the database,
-MongoDB is known to be better for large datasets.
+One database server is required for Opal server to be able to operate. It is your choice to install MySQL or MongoDB. Due to the data schema used by Opal for storing data in the database, MongoDB is known to be better for large datasets.
 
 **MongoDB installation [recommended]**
 
@@ -76,3 +74,30 @@ Finalise the installation by following the recommended [MySQL server configurati
 
 ### Installation of Opal
 
+Latest Opal server installation recommendations are available online in the [Opal Installation
+Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Installation+Guide).
+
+Once installed the Opal server is up and running (though not fully configured).
+
+**Prerequisite:** The package ```apt-transport-https``` is required for OBiBa’s repository to communicate through HTTPS. If you don’t have it installed on your system, install it via:
+
+```sudo apt-get install apt-transport-https```
+
+Then run the following commands to register the OBiBa Debian packages repository where Opal and other tools lies and install Opal server:
+
+   wget -q -O - https://pkg.obiba.org/obiba.org.key | sudo apt-key add -
+   echo 'deb https://pkg.obiba.org stable/' | sudo tee /etc/apt/sources.list.d/obiba.list
+   sudo apt-get update
+   sudo apt-get install opal
+
+Alternatively see [OBiBa RPM repository](http://www.obiba.org/pages/rpm/) instructions.
+
+### Configuration, Administration and Execution of Opal
+
+a) Options for the Java Virtual Machine
+Default configuration of Opal is usually not suitable for a production server. More specifically,
+the Opal application is allocated a maximum of 2G of RAM by default which could be not enough
+for operating on large datasets.
+To increase the allocated memory edit the file /etc/default/opal and modify the value
+of JAVA_ARGS accordingly: -Xmx argument is to be changed for a higher value (at least 4G).
+Then restart Opal server for making the new settings effective:
