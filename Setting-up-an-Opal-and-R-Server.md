@@ -159,3 +159,8 @@ file upload can also be performed through ```HTTPS```),
 3. Allow a limited set of external IP addresses to connect to the
 host: ```131.111.251.165``` and ```131.111.251.227``` (for the analysis server and InterConnect
 admin).
+
+The other services (R and database servers) must not be exposed. Opal server will access them
+locally.
+
+Advanced security setting that can be considered is to restrict the supported encryption protocols and algorithms used by Opal server when communicating through ```HTTPS```. This can be achieved at Opal and/or Java levels. See Opal server documentation for more details.
