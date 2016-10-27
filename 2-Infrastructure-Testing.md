@@ -79,3 +79,29 @@ Then import data into this project.
 You can follow the import task progress by going to the tasks section of the project page. Once
 importation is completed successfully, the ```LifeLines``` table should appear in the tables section
 of the project page.
+
+# TEST THE R SERVER WITH TEST DATA
+You will use the data you imported in the previous section in order to test whether the R Server is correctly installed and works correctly with Opal.
+
+From the shell prompt of the server, start the R console:
+
+    R
+
+The following R script should be executed without errors (make sure to change in this script the administrator’s password with the one of your server):
+
+    # Load Opal R library
+    require('opal')
+    # Then, create an opal object with the login information
+    # Change the login credentials and url with the appropriate values!
+    o <- opal.login(username = 'administrator', password = 'password', url =
+    'https://localhost:8443')
+    # To verify if the connexion with Opal works,
+    # get the list of all projects
+    opal.datasources(o)
+    # Assign the content of the LifeLines table (from the test project)
+    # into a data frame in a R session of the R server
+    opal.assign(o,'D','test.LifeLines', missings = TRUE)
+    # Get the summary of this data frame from the remote R session
+    opal.execute(o,'summary(D)')
+    # Terminate the remote R session
+    opal.logout(o)
