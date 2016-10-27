@@ -85,10 +85,10 @@ Once installed the Opal server is up and running (though not fully configured).
 
 Then run the following commands to register the OBiBa Debian packages repository where Opal and other tools lies and install Opal server:
 
-   wget -q -O - https://pkg.obiba.org/obiba.org.key | sudo apt-key add -
-   echo 'deb https://pkg.obiba.org stable/' | sudo tee /etc/apt/sources.list.d/obiba.list
-   sudo apt-get update
-   sudo apt-get install opal
+    wget -q -O - https://pkg.obiba.org/obiba.org.key | sudo apt-key add -
+    echo 'deb https://pkg.obiba.org stable/' | sudo tee /etc/apt/sources.list.d/obiba.list
+    sudo apt-get update
+    sudo apt-get install opal
 
 Alternatively see [OBiBa RPM repository](http://www.obiba.org/pages/rpm/) instructions.
 
