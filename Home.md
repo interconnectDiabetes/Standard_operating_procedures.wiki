@@ -27,4 +27,23 @@ This section is about installing both Opal and an associated database applicatio
 
 ### Software Requirements
 The following softwares must be installed on your server before you install Opal.
-Note: At least one database management system must be installed. It can be either MongoDB, MySQL or both. Unless you have specific needs or constraints, MongoDB is recommended.
+Note: At least one database management system must be installed. It can be either [MongoDB](https://www.mongodb.com/), [MySQL](https://www.mysql.com/) or both. Unless you have specific needs or constraints, MongoDB is recommended.
+
+| Software| Suggested Version| Use| Installation/Configuration|
+| ------------- | ------------- | ------------- | ------------- |
+| Java Runtime Environment| JRE 8.x  | Java runtime environment - needed to run Opal |[JRE 8 Ubuntu Installation Guide]() |
+| MySQL| >= 5.5.x  | Databasemanagement system - stores data imported into Opal | [MySQL Database Configuration] ()|
+| Java Runtime Environment| Recent server-grade or high-end consumer-grade processor  |
+
+Java Runtime Environment
+JRE 8.x
+Java runtime environment - needed to run Opal
+JRE 8 Ubuntu Installation Guide
+MySQL
+
+
+MySQL Database Configuration
+MongoDB
+>= 2.6.x
+Databasemanagement system - stores data imported into Opal
+MongoDB Database
