@@ -27,23 +27,22 @@ This section is about installing both Opal and an associated database applicatio
 
 ### Software Requirements
 The following softwares must be installed on your server before you install Opal.
-Note: At least one database management system must be installed. It can be either [MongoDB](https://www.mongodb.com/), [MySQL](https://www.mysql.com/) or both. Unless you have specific needs or constraints, MongoDB is recommended.
+
+**Note:** At least one database management system must be installed. It can be either [MongoDB](https://www.mongodb.com/), [MySQL](https://www.mysql.com/) or both. Unless you have specific needs or constraints, MongoDB is recommended.
 
 | Software| Suggested Version| Use| Installation/Configuration|
 | ------------- | ------------- | ------------- | ------------- |
 | Java Runtime Environment| JRE 8.x  | Java runtime environment - needed to run Opal |[JRE 8 Ubuntu Installation Guide]() |
-| MySQL| >= 5.5.x  | Databasemanagement system - stores data imported into Opal | [MySQL Database Configuration] ()|
-| Java Runtime Environment| Recent server-grade or high-end consumer-grade processor  |
+| MySQL| >= 5.5.x  | Databasemanagement system - stores data imported into Opal | [MySQL Database Configuration] (https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQL)|
+| MongoDB| >= 2.6.x  |Databasemanagement system - stores data imported into Opal |[MongoDB Database](https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MongoDB) |
 
-Java Runtime Environment
-JRE 8.x
-Java runtime environment - needed to run Opal
-JRE 8 Ubuntu Installation Guide
-MySQL
+**1. Installation of Java**
 
+Using _apt_, you can install Java 8 via the following sequence of commands:
 
-MySQL Database Configuration
-MongoDB
->= 2.6.x
-Databasemanagement system - stores data imported into Opal
-MongoDB Database
+    sudo add-apt-repository ppa:webupd8team/java
+    sudo apt-get update
+    sudo apt-get install oracle-java8-installer
+
+Alternatively download Oracle Java RPM package.
+
