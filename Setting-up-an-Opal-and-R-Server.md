@@ -141,3 +141,21 @@ Then the R server installation is performed using the following commands:
     sudo service rserver restart
 
 Once done, the R server should be up and running. Default settings are usually enough for Opal to connect to this server.
+
+Alternatively see [CRAN RPM repository](https://cran.r-project.org/bin/linux/redhat/README) and [OBiBa RPM repository](http://www.obiba.org/pages/rpm/) instructions.
+
+# SECURITY CONFIGURATION
+
+Several servers are running on your system, but only a limited number of services should be
+exposed. The communication to these services must be encrypted and can be restricted to a
+limited set of clients.
+
+The following firewall rules must be applied:
+
+1. Allow HTTPS connections to Opal through the port ```8443``` (this port number can be
+configured; a reverse proxy can also be setup),
+2. Allow SFTP connections to Opal through the port ```8022``` (this firewall rule is optional, as
+file upload can also be performed through ```HTTPS```),
+3. Allow a limited set of external IP addresses to connect to the
+host: ```131.111.251.165``` and ```131.111.251.227``` (for the analysis server and InterConnect
+admin).
