@@ -92,12 +92,16 @@ Then run the following commands to register the OBiBa Debian packages repository
 
 Alternatively see [OBiBa RPM repository](http://www.obiba.org/pages/rpm/) instructions.
 
-### Configuration, Administration and Execution of Opal
+### CONFIGURATION, ADMINISTRATION AND EXECUTION OF OPAL
 
-a) Options for the Java Virtual Machine
-Default configuration of Opal is usually not suitable for a production server. More specifically,
-the Opal application is allocated a maximum of 2G of RAM by default which could be not enough
-for operating on large datasets.
-To increase the allocated memory edit the file /etc/default/opal and modify the value
-of JAVA_ARGS accordingly: -Xmx argument is to be changed for a higher value (at least 4G).
+#### OPTIONS FOR THE JAVA VIRTUAL MACHINE
+Default configuration of Opal is usually not suitable for a production server. More specifically, the Opal application is allocated a maximum of 2GB of RAM by default which could be not enough for operating on large datasets.
+
+To increase the allocated memory edit the file ```/etc/default/opal``` and modify the value
+of ````JAVA_ARGS``` accordingly: ```-Xmx``` argument is to be changed for a higher value (at least 4GB).
+
 Then restart Opal server for making the new settings effective:
+
+    sudo service opal restart
+
+#### OPAL SERVICE LOG FILES
