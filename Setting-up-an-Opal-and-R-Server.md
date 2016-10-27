@@ -1,5 +1,3 @@
-#SETTING UP AN OPAL AND AN R SERVER
-
 This section explains in details how to install and configure both Opal, R and a database application.
 Opal will be used as the core data warehouse in your installation. Opal provides all the necessary tools to import, transform and describe data. Note that Opal is not a database: Opal needs to connect to a database application to store its data.
 
@@ -8,7 +6,7 @@ The instructions given assume that Opal, R and the database servers will be depl
 
 Most of the following instructions and related information are taken from [Opal Server Administrator Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Server+Administrator+Guide). Please refer to this online documentation for updated information.
 
-##HARDWARE REQUIREMENTS
+#HARDWARE REQUIREMENTS
 Although it is possible to install Opal, R and the database applications on different machines, this documentation assumes that these different software will be installed on the same host. As a consequence the hardware requirements must satisfy the combination of these three applications.
 
 | Component  | Requirement |
@@ -22,10 +20,10 @@ _* The required disk space varies in function of the number of participants (and
 Note that R is a single-threaded application and having CPUs with multi-cores will not make R computations faster: the performance of a single CPU core should be as good as possible.
 Note also that R works in memory, then make sure the server has enough RAM for satisfying R needs without affecting too much the other applications. The recommended RAM size then should be adjusted depending on the size of the datasets and the type of statistical analysis that will be conducted (and the number of researchers running analysis simultaneously).
 
-## INSTALLING OPAL SERVER
+# INSTALLING OPAL SERVER
 This section is about installing both Opal and an associated database application.
 
-### SOFTWARE REQUIREMENTS
+## SOFTWARE REQUIREMENTS
 The following softwares must be installed on your server before you install Opal.
 
 **Note:** At least one database management system must be installed. It can be either [MongoDB](https://www.mongodb.com/), [MySQL](https://www.mysql.com/) or both. Unless you have specific needs or constraints, MongoDB is recommended.
@@ -36,7 +34,7 @@ The following softwares must be installed on your server before you install Opal
 | MySQL| >= 5.5.x  | Databasemanagement system - stores data imported into Opal | [MySQL Database Configuration] (https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQL)|
 | MongoDB| >= 2.6.x  |Databasemanagement system - stores data imported into Opal |[MongoDB Database](https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MongoDB) |
 
-#### INSTALLATION OF JAVA
+### INSTALLATION OF JAVA
 
 Using _apt_, you can install Java 8 via the following sequence of commands:
 
@@ -46,11 +44,11 @@ Using _apt_, you can install Java 8 via the following sequence of commands:
 
 Alternatively download [Oracle Java RPM package](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
-#### INSTALLATION OF THE DATABASE
+### INSTALLATION OF THE DATABASE
 
 One database server is required for Opal server to be able to operate. It is your choice to install MySQL or MongoDB. Due to the data schema used by Opal for storing data in the database, MongoDB is known to be better for large datasets.
 
-###### MONGODB INSTALLATION [RECOMMENDED]
+##### MONGODB INSTALLATION [RECOMMENDED]
 
 MongoDB is the recommended database engine.
 See detailed [MongoDB Ubuntu Installation Guide](https://docs.mongodb.com/master/tutorial/install-mongodb-on-ubuntu/) that can be summarized as follows:
@@ -62,7 +60,7 @@ See detailed [MongoDB Ubuntu Installation Guide](https://docs.mongodb.com/master
 
 Alternatively see [MongoDB RedHat/CentOS Installation Guide](http://docs.mongodb.org/master/tutorial/install-mongodb-on-red-hat/).
 
-##### MYSQL INSTALLATION
+#### MYSQL INSTALLATION
 
 MySQL database server can be installed using the following _apt_ command:
 
@@ -72,7 +70,7 @@ Alternatively see [MySQL RPM Repository](http://dev.mysql.com/doc/mysql-repo-exc
 
 Finalise the installation by following the recommended [MySQL server configuration](https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQLServerConfiguration).
 
-### INSTALLATION OF OPAL
+## INSTALLATION OF OPAL
 
 Latest Opal server installation recommendations are available online in the [Opal Installation
 Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Installation+Guide).
@@ -92,9 +90,9 @@ Then run the following commands to register the OBiBa Debian packages repository
 
 Alternatively see [OBiBa RPM repository](http://www.obiba.org/pages/rpm/) instructions.
 
-### CONFIGURATION, ADMINISTRATION AND EXECUTION OF OPAL
+## CONFIGURATION, ADMINISTRATION AND EXECUTION OF OPAL
 
-#### OPTIONS FOR THE JAVA VIRTUAL MACHINE
+### OPTIONS FOR JAVA VIRTUAL MACHINE
 Default configuration of Opal is usually not suitable for a production server. More specifically, the Opal application is allocated a maximum of 2GB of RAM by default which could be not enough for operating on large datasets.
 
 To increase the allocated memory edit the file ```/etc/default/opal``` and modify the value
@@ -104,4 +102,13 @@ Then restart Opal server for making the new settings effective:
 
     sudo service opal restart
 
-#### OPAL SERVICE LOG FILES
+### OPAL SERVICE LOG FILES
+
+For troubleshooting, the log files to be inspected are located in ```/var/log/opal``` directory.
+
+Opal offers many configuration possibilities (see Opal documentation for more details):
+
+* Some are file-based (located in the folder ```/etc/opal```)
+*Others are accessible from the web application interface (located at ```https://<host>:8443```)
+
+# INSTALLING R SERVER
