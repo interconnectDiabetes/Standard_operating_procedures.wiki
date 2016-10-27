@@ -3,9 +3,7 @@ section explains how to set up DataSHIELD on your server.
 
 # INSTALL DATASHIELD PACKAGES
 
-Each server in the network must be configured the same way so that same computation is done
-in each Opal for one client request. This is done by using the DataSHIELD-R packages
-repository.
+Each server in the network must be configured the same way so that same computation is done in each Opal for one client request. This is done by using the DataSHIELD-R packages repository.
 
 To install these packages, follow these steps:
 
@@ -14,21 +12,20 @@ To install these packages, follow these steps:
 3. Leave the default option: “Install all DataSHIELD packages” and click "Install"
 4. Restart the Opal service:
 
-    sudo service opal restart
-
-5. The DataSHIELD packages should appear in the list and the Methods section should also
-be populated with entries.
+   ````sudo service opal restart````
+5. The DataSHIELD packages should appear in the list and the Methods section should also be populated with entries.
 
 # CREATE AN INTERCONNECT USER
 
-Now we need to create a user account for an InterConnect user to be able to run a test analysis
-against your server:
-1. Go to the "Administration" page, and click on "Users and Groups" section.
-2. Click on "Add User".
-3. Select "Add user with certificate".
-4. Give the user the name ```InterConnect```
-5. Paste the following certificate into the box and click "Save" (copy the entire contents of
-the box below)
+Now we need to create a user account for an InterConnect user to be able to run a test analysis against your server:
+
+1.  Go to the "Administration" page, and click on "Users and Groups" section.
+2.  Click on "Add User".
+3.  Select "Add user with certificate".
+4.  Give the user the name ```InterConnect```
+5.  Paste the following certificate into the box and click "Save" (copy the entire contents of the box below)
+
+***
 
     -----BEGIN CERTIFICATE-----
     MIIChjCCAe+gAwIBAgIJAKuCGJpv/eZJMA0GCSqGSIb3DQEBCwUAMFwxCzAJBgNV
@@ -50,6 +47,7 @@ the box below)
 # SET DATASHIELD PERMISSIONS
 
 The InterConnect user must be given permission to access the server using DataSHIELD.
+
 1. Go to the “Administration” page, and click on “DataSHIELD” section.
 2. Scroll down the page and Click on “Add Permission”.
 3. Select “Add user permission”.
