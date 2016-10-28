@@ -126,3 +126,13 @@ An empty table can be created from the data dictionary Excel file. This section 
 |5. Select the uploaded file by checking the box. Click “Select” and then “Next >”,|![pic](https://cloud.githubusercontent.com/assets/8521654/19809091/8d7c3756-9d1f-11e6-8f76-8914c0a83787.png)|
 |6. Check the box next to your table name (there should be only new variables),|![pic](https://cloud.githubusercontent.com/assets/8521654/19809501/7dfb7786-9d21-11e6-93da-b8238dab7592.png)|
 |7. Click “Finish”. You should see an empty table in your project.|![pic](https://cloud.githubusercontent.com/assets/8521654/19809522/9449c5a6-9d21-11e6-9628-fb4b4ebfa353.png)|
+
+## UPLOADING DATA TO YOUR NEW TABLE IN OPAL
+
+After creating the empty table, it needs to be populated with your data. Depending on whether you are using a CSV (Excel) file or SPSS file, the steps are slightly different.
+
+For a CSV file (can be created with Excel):
+
+|||
+|---|---|
+|1. Go to the project page that you created in section 4.4 – you should see an empty table,|![pic](https://cloud.githubusercontent.com/assets/8521654/19809749/853729e0-9d22-11e6-9d2f-509236c2f0cb.png)|
