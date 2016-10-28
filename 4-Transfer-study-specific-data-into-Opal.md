@@ -136,3 +136,11 @@ For a CSV file (can be created with Excel):
 |||
 |---|---|
 |1. Go to the project page that you created in section 4.4 – you should see an empty table,|![pic](https://cloud.githubusercontent.com/assets/8521654/19809749/853729e0-9d22-11e6-9d2f-509236c2f0cb.png)|
+|2. Click on the "Import" button to open the "Import Data" window,||
+|3. Click “Next” and then “Browse”,||
+|4. Select “Upload” to upload your data file (CSV format),||
+|5. Select the uploaded file, click “Select” and then “Next”,||
+|6. **VERY IMPORTANT**  – check that the name in the “Destination Table” field matches the name of your table from the previous section. If in doubt, delete the contents of the field and then start to type your table name – an autocomplete option should appear.||
+|7. Click “Next”. If the data look reasonable, then click “Next” again,||
+|8. Check the box next to your table name. Confirm that there are no new, modified or conflicting variables and click “Next”. If this is not the case, go back and check your table name in step #6,||
+|9.Click “Finish”. Your table should now be populated with the data. This may take a while, but if you refresh the page the number of entities should start to increase.||
