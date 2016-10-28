@@ -60,12 +60,12 @@ The InterConnect user must be given permission to access the server using DataSH
 Now it is necessary to set up the permissions for the user on the ```LifeLines``` table in the test project.
 
 |   |  |
-| ---- | ------------- |
+| ---- | ----------------------------------------------- |
 | 1. Go to the test project page, _tables_ section and click on the ```LifeLines``` table you created previously,|  ![pic](https://cloud.githubusercontent.com/assets/8521654/19807384/c2cb499a-9d17-11e6-8550-8202948c38fd.png) |
 | 2. This should take you to the overview of the table,  |  ![pic](https://cloud.githubusercontent.com/assets/8521654/19807408/de5ecc7c-9d17-11e6-8206-53c333f6e439.png)|
-| 3. On the “Permissions” tab, click “Add Permission” and select “Add user permission…”,  |  ![image]() |
-| 4. In the name field, type ```InterConnect```,  |  ![image]() |
-| 5.	Leave the default permission of “View dictionary and summaries” (depending on the agreement with the study, the permission “View dictionary and values” should be chosen instead), and save.  |  ![image]() |
+| 3. On the “Permissions” tab, click “Add Permission” and select “Add user permission…”,  |  ![pic](https://cloud.githubusercontent.com/assets/8521654/19807834/d26a2d2e-9d19-11e6-868c-5b06efb57304.png) |
+| 4. In the name field, type ```InterConnect```,  |  ![pic](https://cloud.githubusercontent.com/assets/8521654/19807862/ee5e14fa-9d19-11e6-8ec7-da868c807169.png) |
+| 5.	Leave the default permission of “View dictionary and summaries” (depending on the agreement with the study, the permission “View dictionary and values” should be chosen instead), and save.  |  ![pic](https://cloud.githubusercontent.com/assets/8521654/19807879/05d5416c-9d1a-11e6-821b-7208e96ec5df.png) |
 
 # TEST THE FUNCTIONALITY
 
