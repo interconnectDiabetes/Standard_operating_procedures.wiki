@@ -92,9 +92,37 @@ The data dictionary information required for each study variable is presented in
 |**Value type**| Type of variable:<ul><li>Decimal (_numerical values with a fractional component_)</li><li>Integer (_numerical values without a fractional component_)</li><li>Text (_alphanumerical values_)</li><li>Date (_values written in a defined date format_)</li><li>Datetime (_values written in a defined date and time format_)</li><li>Boolean (_two possible values (usually denoted true or false)_)</li></ul>|
 |**Unit**|Measurement unit of the variable (e.g. _cm, mmol/L_)|
 
-| **Additional information for categories (separate tab in Excel file)** ||
+| |**Additional information for categories (separate tab in Excel file)** |
 | ------------- | ------------- |
-|Category code	|Value assigned to  each  variable  category  (e.g.  Type  of  diabetes  has  5 categories: _1, 2, 3, 8, 9_)|
-|Category label	|Short description of the category (e.g.: <ul><li>1: _Type 1 diabetes_ </li><li>2: _Type 2 diabetes_</li><li>3: _Gestational diabetes_</li><li>8: _Prefers not to answer_</li><li>9: _Missing_</li></ul>|
-|Missing|Code assigned to each category identifying it as a missing value (e.g.:<ul><li>1: _Type 1 diabetes (Not missing = 0)_</li><li>2: _Type 2 diabetes (Not missing = 0)_</li><li>3: _Gestational diabetes (Not missing = 0)_</li><li>8: _Prefers not to answer (Missing = 1)_</li><li>9: _Missing (Missing = 1))_</li></ul>|
+|*Category code*	|Value assigned to  each  variable  category  (e.g.  Type  of  diabetes  has  5 categories: _1, 2, 3, 8, 9_)|
+|*Category label*|Short description of the category (e.g.: <ul><li>1: _Type 1 diabetes_ </li><li>2: _Type 2 diabetes_</li><li>3: _Gestational diabetes_</li><li>8: _Prefers not to answer_</li><li>9: _Missing_</li></ul>|
+|*Missing*|Code assigned to each category identifying it as a missing value (e.g.:<ul><li>1: _Type 1 diabetes (Not missing = 0)_</li><li>2: _Type 2 diabetes (Not missing = 0)_</li><li>3: _Gestational diabetes (Not missing = 0)_</li><li>8: _Prefers not to answer (Missing = 1)_</li><li>9: _Missing (Missing = 1))_</li></ul>|
 
+# CREATE NEW PROJECT
+
+In Opal, a project is the workspace for managing tables of data. Opal can support several projects and each project can have many tables. It is required to create a project before importing data into Opal.
+
+1. Go to the "Projects" page.
+2. Add a Project by clicking on the "Add Project" button. Then, in the "Add Project" popup window,
+
+   a. Enter a suitable name in the name field (InterConnect technical support can advise),
+
+   b. Select the database you created in section 2 as the project’s data store,
+
+   c. Save the project.
+
+# CREATING A TABLE AND UPLOADING DATA IN OPAL
+
+## CREATING AN EMPTY TABLE USING A DATA DICTIONARY IN OPAL
+
+An empty table can be created from the data dictionary Excel file. This section can be skipped if you are using an SPSS file. Below are the steps:
+
+|||
+|---|---|
+|1. Go to the project page that you created previously||
+|2. Click the Add Table button and choose “Add/update tables from dictionary…”|![pic](https://cloud.githubusercontent.com/assets/8521654/19808975/10acd500-9d1f-11e6-9d6b-d4c8f05ff143.png)|
+|3. Click on “Browse” and select “Upload” |![pic](https://cloud.githubusercontent.com/assets/8521654/19809041/55df4662-9d1f-11e6-803c-b317789942f0.png)|
+|4. Upload your data dictionary (either Excel format),|![pic](https://cloud.githubusercontent.com/assets/8521654/19809067/748847b2-9d1f-11e6-82af-9c4198f2cd98.png)|
+|5. Select the uploaded file by checking the box. Click “Select” and then “Next >”,|![pic](https://cloud.githubusercontent.com/assets/8521654/19809091/8d7c3756-9d1f-11e6-8f76-8914c0a83787.png)|
+|6. Check the box next to your table name (there should be only new variables),||
+|7. Click “Finish”. You should see an empty table in your project.||
