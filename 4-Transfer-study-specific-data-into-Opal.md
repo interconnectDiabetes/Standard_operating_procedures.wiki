@@ -92,7 +92,7 @@ The data dictionary information required for each study variable is presented in
 |**Value type**| Type of variable:<ul><li>Decimal (_numerical values with a fractional component_)</li><li>Integer (_numerical values without a fractional component_)</li><li>Text (_alphanumerical values_)</li><li>Date (_values written in a defined date format_)</li><li>Datetime (_values written in a defined date and time format_)</li><li>Boolean (_two possible values (usually denoted true or false)_)</li></ul>|
 |**Unit**|Measurement unit of the variable (e.g. _cm, mmol/L_)|
 
-| **Additional information for categories (separate tab in Excel file)** |
+| **Additional information for categories (separate tab in Excel file)** ||
 | ------------- | ------------- |
 |Category code	|Value assigned to  each  variable  category  (e.g.  Type  of  diabetes  has  5 categories: _1, 2, 3, 8, 9_)|
 |Category label	|Short description of the category (e.g.: <ul><li>1: _Type 1 diabetes_ </li><li>2: _Type 2 diabetes_</li><li>3: _Gestational diabetes_</li><li>8: _Prefers not to answer_</li><li>9: _Missing_</li></ul>|
