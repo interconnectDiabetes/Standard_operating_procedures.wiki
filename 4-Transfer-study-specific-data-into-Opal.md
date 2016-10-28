@@ -146,3 +146,15 @@ For a CSV file (can be created with Excel):
 |9. Click “Finish”.<br>Your table should now be populated with the data.<br>This may take a while, but if you refresh the page the number of entities should start to increase.|![4-5-2-9](https://cloud.githubusercontent.com/assets/8521654/19810346/051f3164-9d25-11e6-87e3-0670b3766113.png)|
 
 *If this step is not done correctly, the data will not be inserted into your empty table. Instead a new table will be created that just contains text values.
+
+**For a SPSS file**, the process is almost identical to the CSV file and does not require the data dictionary step, so is summarized below:
+
+1. Go to the project page that you created previously,
+2. Click on the "Import" button to open the "Import Data" window,
+3. For the "Data Format" drop-down, select "SPSS" option and click on the "Next" button.
+4. Select “Upload” to upload your data file,
+5. Select the uploaded file, click “Select” and then “Next”,
+6. Click on the "Next" button so that you skip the "Import Data" step (no need to enter a table name).
+7. Tick the checkbox to the left of your table and click on the "Next" button.
+8. Click on the "Next" button.
+9. Click on the "Finish" button.
