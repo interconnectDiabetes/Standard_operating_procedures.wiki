@@ -87,18 +87,9 @@ The data dictionary information required for each study variable is presented in
 | ------------- | ------------- |
 | **Table**  |  Name of the table the variable is associated with. **IDEALLY THIS SHOULD MATCH THE FILE NAME YOU CHOSE PREVIOUSLY** |
 |**Variable name** | Name of the variable – watch out for leading/trailing spaces in variable names as this can cause problems later on |
-|TesT|<ul><li>item1</li><li>item2</li></ul>|
 |**Label** | Short description of the variable specifying its content (e.g. _Type of diabetes_) Further information can be added in the description field. 
-|**Description**|Additional information about the variable such as:  * For variables collected by questionnaire, the question itself or any relevant information about the variable (e.g. _Have you ever been told by a doctor that you had diabetes?_)
-* For variables about physical/laboratory measures, any relevant information describing the context of measurement (e.g. _self-reported measure, measure by a trained professional_) or related to the protocol (e.g. _measure taken when the participant is at rest_)
-* For derived or constructed variables, any relevant information about the derivation or construction of the variable (e.g. _MMSE total score, total energy in Kcal per day derived from diet questionnaire_)|
-|**Value type**| Type of variable:
-* Decimal (_numerical values with a fractional component_)
-* Integer (_numerical values without a fractional component_)
-* Text (_alphanumerical values_)
-* Date (_values written in a defined date format_)
-* Datetime (_values written in a defined date and time format_)
-* Boolean (_two possible values (usually denoted true or false)_)|
+|**Description**|Additional information about the variable such as: <ul><li> For variables collected by questionnaire, the question itself or any relevant information about the variable (e.g. _Have you ever been told by a doctor that you had diabetes?_)</li><li>For variables about physical/laboratory measures, any relevant information describing the context of measurement (e.g. _self-reported measure, measure by a trained professional_) or related to the protocol (e.g. _measure taken when the participant is at rest_)</li><li>For derived or constructed variables, any relevant information about the derivation or construction of the variable (e.g. _MMSE total score, total energy in Kcal per day derived from diet questionnaire_)</li></ul>|
+|**Value type**| Type of variable:<ul><li>Decimal (_numerical values with a fractional component_)</li><li>Integer (_numerical values without a fractional component_)</li><li>Text (_alphanumerical values_)</li><li>Date (_values written in a defined date format_)</li><li>Datetime (_values written in a defined date and time format_)</li><li>Boolean (_two possible values (usually denoted true or false)_)</li></ul>|
 |**Unit**|Measurement unit of the variable (e.g. _cm, mmol/L_)|
 
 | **Additional information for categories (separate tab in Excel file)** |
