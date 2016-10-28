@@ -94,3 +94,7 @@ The data dictionary information required for each study variable is presented in
 
 | **Additional information for categories (separate tab in Excel file)** |
 | ------------- | ------------- |
+|Category code	|Value assigned to  each  variable  category  (e.g.  Type  of  diabetes  has  5 categories: _1, 2, 3, 8, 9_)|
+|Category label	|Short description of the category (e.g.: <ul><li>1: _Type 1 diabetes_ </li><li>2: _Type 2 diabetes_</li><li>3: _Gestational diabetes_</li><li>8: _Prefers not to answer_</li><li>9: _Missing_</li></ul>|
+|Missing|Code assigned to each category identifying it as a missing value (e.g.:<ul><li>1: _Type 1 diabetes (Not missing = 0)_</li><li>2: _Type 2 diabetes (Not missing = 0)_</li><li>3: _Gestational diabetes (Not missing = 0)_</li><li>8: _Prefers not to answer (Missing = 1)_</li><li>9: _Missing (Missing = 1))_</li></ul>|
+
