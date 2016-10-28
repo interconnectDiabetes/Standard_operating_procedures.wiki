@@ -133,14 +133,15 @@ After creating the empty table, it needs to be populated with your data. Dependi
 
 For a CSV file (can be created with Excel):
 
-|||
+||  |
 |---|---|
 |1. Go to the project page that you created in section 4.4 – you should see an empty table,|![pic](https://cloud.githubusercontent.com/assets/8521654/19809749/853729e0-9d22-11e6-9d2f-509236c2f0cb.png)|
-|2. Click on the "Import" button to open the "Import Data" window,||
-|3. Click “Next” and then “Browse”,||
-|4. Select “Upload” to upload your data file (CSV format),||
-|5. Select the uploaded file, click “Select” and then “Next”,||
-|6. **VERY IMPORTANT**  – check that the name in the “Destination Table” field matches the name of your table from the previous section. If in doubt, delete the contents of the field and then start to type your table name – an autocomplete option should appear.||
-|7. Click “Next”. If the data look reasonable, then click “Next” again,||
-|8. Check the box next to your table name. Confirm that there are no new, modified or conflicting variables and click “Next”. If this is not the case, go back and check your table name in step #6,||
-|9.Click “Finish”. Your table should now be populated with the data. This may take a while, but if you refresh the page the number of entities should start to increase.||
+|2. Click on the "Import" button to open the "Import Data" window,|
+![4-5-2-2](https://cloud.githubusercontent.com/assets/8521654/19810351/053b5bbe-9d25-11e6-9201-04f54d6e548a.png)|
+|3. Click “Next” and then “Browse”,|![4-5-2-3](https://cloud.githubusercontent.com/assets/8521654/19810353/053d33c6-9d25-11e6-970c-470ec9db16a3.png)|
+|4. Select “Upload” to upload your data file (CSV format),|![4-5-2-4](https://cloud.githubusercontent.com/assets/8521654/19810352/053b37b0-9d25-11e6-858d-be2b94ad7ceb.png)|
+|5. Select the uploaded file, click “Select” and then “Next”,|![4-5-2-5](https://cloud.githubusercontent.com/assets/8521654/19810349/053a578c-9d25-11e6-9efe-10de67af1d13.png)|
+|6. **VERY IMPORTANT**  – check that the name in the “Destination Table” field matches the name of your table from the previous section.<br>If in doubt, delete the contents of the field and then start to type your table name<br>– an autocomplete option should appear.|![4-5-2-6](https://cloud.githubusercontent.com/assets/8521654/19810350/053a5ad4-9d25-11e6-8896-f74f6f7bf0fa.png)|
+|7. Click “Next”. If the data look reasonable, then click “Next” again,|![4-5-2-7](https://cloud.githubusercontent.com/assets/8521654/19810348/0534621e-9d25-11e6-855d-3888cd1fdc40.png)|
+|8. Check the box next to your table name.<br>Confirm that there are no new, modified or conflicting variables and click “Next”.<br>If this is not the case, go back and check your table name in step #6,|![4-5-2-8](https://cloud.githubusercontent.com/assets/8521654/19810354/054a6e42-9d25-11e6-8c75-ee20f8151a01.png)|
+|9.Click “Finish”.<br>Your table should now be populated with the data.<br>This may take a while, but if you refresh the page the number of entities should start to increase.|![4-5-2-9](https://cloud.githubusercontent.com/assets/8521654/19810346/051f3164-9d25-11e6-87e3-0670b3766113.png)|
