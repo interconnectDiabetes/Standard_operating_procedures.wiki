@@ -3,7 +3,9 @@ section explains how to set up DataSHIELD on your server.
 
 # INSTALL DATASHIELD PACKAGES
 
-Each server in the network must be configured the same way so that same computation is done in each Opal for one client request. This is done by using the DataSHIELD-R packages repository.
+Each server in the network must be configured the same way so that same computation is done in each Opal for one client request. This is done by using the 
+
+DataSHIELD-R packages repository.
 
 To install these packages, follow these steps:
 
@@ -61,7 +63,14 @@ project.
 
 |   |  |
 | ------------- | ------------- |
-| 1. Go to the test project page, _tables_ section and click on the ```LifeLines``` table you created previously,  |  ![plane](https://cloud.githubusercontent.com/assets/8521654/19775156/6a409ff6-9c67-11e6-9a2d-1640005796c1.png) |
-| 1. Go to the test project page, _tables_ section and click on the ```LifeLines``` table you created previously,  |  ![image](https://cloud.githubusercontent.com/assets/8521654/19775341/06a9320e-9c68-11e6-9976-d881a7645866.png) |
+| 1. Go to the test project page, _tables_ section and click on the ```LifeLines``` table you created previously,  |  ![image]() |
+| 2. This should take you to the overview of the table,  |  ![image]() |
+| 3. On the “Permissions” tab, click “Add Permission” and select “Add user permission…”,  |  ![image]() |
+| 4. In the name field, type ```InterConnect```,  |  ![image]() |
+| 5.	Leave the default permission of “View dictionary and summaries” (depending on the agreement with the study, the permission “View dictionary and 
 
+values” should be chosen instead), and save.  |  ![image]() |
 
+# TEST THE FUNCTIONALITY
+
+Contact InterConnect technical support [InterConnectSupport@mrc-epid.cam.ac.uk](mailto:InterConnectSupport@mrc-epid.cam.ac.uk) who will check that they can run a summary analysis on the test dataset.
