@@ -124,5 +124,5 @@ An empty table can be created from the data dictionary Excel file. This section 
 |3. Click on “Browse” and select “Upload” |![pic](https://cloud.githubusercontent.com/assets/8521654/19809041/55df4662-9d1f-11e6-803c-b317789942f0.png)|
 |4. Upload your data dictionary (either Excel format),|![pic](https://cloud.githubusercontent.com/assets/8521654/19809067/748847b2-9d1f-11e6-82af-9c4198f2cd98.png)|
 |5. Select the uploaded file by checking the box. Click “Select” and then “Next >”,|![pic](https://cloud.githubusercontent.com/assets/8521654/19809091/8d7c3756-9d1f-11e6-8f76-8914c0a83787.png)|
-|6. Check the box next to your table name (there should be only new variables),||
-|7. Click “Finish”. You should see an empty table in your project.||
+|6. Check the box next to your table name (there should be only new variables),|![pic](https://cloud.githubusercontent.com/assets/8521654/19809501/7dfb7786-9d21-11e6-93da-b8238dab7592.png)|
+|7. Click “Finish”. You should see an empty table in your project.|![pic](https://cloud.githubusercontent.com/assets/8521654/19809522/9449c5a6-9d21-11e6-9628-fb4b4ebfa353.png)|
