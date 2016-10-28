@@ -3,9 +3,7 @@ section explains how to set up DataSHIELD on your server.
 
 # INSTALL DATASHIELD PACKAGES
 
-Each server in the network must be configured the same way so that same computation is done in each Opal for one client request. This is done by using the 
-
-DataSHIELD-R packages repository.
+Each server in the network must be configured the same way so that same computation is done in each Opal for one client request. This is done by using the DataSHIELD-R packages repository.
 
 To install these packages, follow these steps:
 
@@ -15,6 +13,7 @@ To install these packages, follow these steps:
 4. Restart the Opal service:
 
    ````sudo service opal restart````
+
 5. The DataSHIELD packages should appear in the list and the Methods section should also be populated with entries.
 
 # CREATE AN INTERCONNECT USER
@@ -58,8 +57,7 @@ The InterConnect user must be given permission to access the server using DataSH
 
 # SET PROJECT PERMISSIONS
 
-Now it is necessary to set up the permissions for the user on the ```LifeLines``` table in the test
-project.
+Now it is necessary to set up the permissions for the user on the ```LifeLines``` table in the test project.
 
 |   |  |
 | ------------- | ------------- |
@@ -67,9 +65,7 @@ project.
 | 2. This should take you to the overview of the table,  |  ![image]() |
 | 3. On the “Permissions” tab, click “Add Permission” and select “Add user permission…”,  |  ![image]() |
 | 4. In the name field, type ```InterConnect```,  |  ![image]() |
-| 5.	Leave the default permission of “View dictionary and summaries” (depending on the agreement with the study, the permission “View dictionary and 
-
-values” should be chosen instead), and save.  |  ![image]() |
+| 5.	Leave the default permission of “View dictionary and summaries” (depending on the agreement with the study, the permission “View dictionary and values” should be chosen instead), and save.  |  ![image]() |
 
 # TEST THE FUNCTIONALITY
 
