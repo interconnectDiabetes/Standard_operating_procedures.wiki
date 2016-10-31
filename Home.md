@@ -3,7 +3,8 @@
 |----|
 |Please contact [InterConnectSupport@mrc-epid.cam.ac.uk](mailto:InterConnectSupport@mrc-epid.cam.ac.uk) if you have any queries relating to this guide, need further guidance, or would like to provide any feedback.|
 
-This wiki explains in detail how to install and configure Opal, R and a database application.
+This wiki explains in detail the standard operating procedure for installing and configuring Opal, R and a database application.
+
 Opal will be used as the core data warehouse in your installation. Opal provides all the necessary tools to import, transform and describe data. Note that Opal is not a database: Opal needs to connect to a database application to store its data.
 
 R provides a software environment for statistical computing and graphics. R will be used as a server: Opal will connect to this server to control remote accesses, push data to be analysed and retrieve results.
