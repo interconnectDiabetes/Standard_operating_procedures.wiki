@@ -158,3 +158,16 @@ After creating the empty table, it needs to be populated with your data. Dependi
 7. Tick the checkbox to the left of your table and click on the "Next" button.
 8. Click on the "Next" button.
 9. Click on the "Finish" button.
+
+
+|||
+|---|---|
+|1. Go to the project page that you created previously,|![4-5-3-01](https://cloud.githubusercontent.com/assets/8521654/19857886/53348a6c-9f77-11e6-83c9-d4cfabd9a190.PNG)|
+|2. Click on the "Import" button to open the "Import Data" window,|![4-5-3-02](https://cloud.githubusercontent.com/assets/8521654/19857888/5350d852-9f77-11e6-94af-6a4060f200d3.PNG)|
+|3. For the "Data Format" drop-down, select "SPSS" option and click on the "Next" button.|![4-5-3-03](https://cloud.githubusercontent.com/assets/8521654/19857889/53557bbe-9f77-11e6-80a2-feb800c8119d.PNG)|
+|4. Click "Browse" and select “Upload” to upload your data file,|![4-5-3-04](https://cloud.githubusercontent.com/assets/8521654/19857891/5359492e-9f77-11e6-90b2-6a8cadb5a366.PNG)|
+|5. Select the uploaded file, click “Select” and then “Next”,|![4-5-3-05](https://cloud.githubusercontent.com/assets/8521654/19857890/5355eb1c-9f77-11e6-9d56-60fe060f524c.PNG)|
+|6. Click on the "Next" button so that you skip the "Import Data" step (no need to enter a table name).|![4-5-3-06](https://cloud.githubusercontent.com/assets/8521654/19857892/535da6fe-9f77-11e6-829d-770ff2230b89.PNG)|
+|7. Tick the checkbox to the left of your table and click on the "Next" button.|![4-5-3-07](https://cloud.githubusercontent.com/assets/8521654/19857887/534edbce-9f77-11e6-828f-2f61f97141fc.PNG)|
+|8. Click on the "Next" button.|![4-5-3-08](https://cloud.githubusercontent.com/assets/8521654/19857894/53617f40-9f77-11e6-8624-adce2d164f2a.PNG)|
+|9. Click on the "Finish" button.|![4-5-3-09](https://cloud.githubusercontent.com/assets/8521654/19857893/536030fe-9f77-11e6-92a2-77523711f6a3.PNG)|
