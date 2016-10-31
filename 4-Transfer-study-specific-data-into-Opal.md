@@ -115,7 +115,7 @@ In Opal, a project is the workspace for managing tables of data. Opal can suppor
 
 ## CREATING AN EMPTY TABLE USING A DATA DICTIONARY IN OPAL
 
-An empty table can be created from the data dictionary Excel file. This section can be skipped if you are using an SPSS file. Below are the steps:
+An empty table can be created from the data dictionary Excel file. **This section can be skipped if you are using an SPSS file.** Below are the steps:
 
 |||
 |---|---|
@@ -147,18 +147,7 @@ After creating the empty table, it needs to be populated with your data. Dependi
 
 *If this step is not done correctly, the data will not be inserted into your empty table. Instead a new table will be created that just contains text values.
 
-**For a SPSS file**, the process is almost identical to the CSV file and does not require the data dictionary step, so is summarized below:
-
-1. Go to the project page that you created previously,
-2. Click on the "Import" button to open the "Import Data" window,
-3. For the "Data Format" drop-down, select "SPSS" option and click on the "Next" button.
-4. Select “Upload” to upload your data file,
-5. Select the uploaded file, click “Select” and then “Next”,
-6. Click on the "Next" button so that you skip the "Import Data" step (no need to enter a table name).
-7. Tick the checkbox to the left of your table and click on the "Next" button.
-8. Click on the "Next" button.
-9. Click on the "Finish" button.
-
+**For a SPSS file**, the process is almost identical to the CSV file but does not require the data dictionary step:
 
 |||
 |---|---|
