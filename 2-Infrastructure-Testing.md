@@ -108,7 +108,9 @@ The following R script should be executed without errors (make sure to change in
 
 The expected output result from the data frame summary command is:
 
-GESLACHT GEWICHT 	LENGTE HEALTH17A1 HEALTH17B1 HEALTH17D1
+|GESLACHT|GEWICHT|LENGTE|HEALTH17A1|HEALTH17B1|HEALTH17D1
+
+
 1:2551 	Min. : 31.00 Min. :144.2 1: 425 1: 0 1:4666
 2:2473 1st Qu.: 66.94 1st Qu.:172.2 2:4599 2:5024 2: 0
 Median : 76.08 Median :178.5 3: 0 3: 150
