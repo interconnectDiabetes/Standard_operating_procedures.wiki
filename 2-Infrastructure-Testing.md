@@ -93,8 +93,7 @@ The following R script should be executed without errors (make sure to change in
     require('opal')
     # Then, create an opal object with the login information
     # Change the login credentials and url with the appropriate values!
-    o <- opal.login(username = 'administrator', password = 'password', url =
-    'https://localhost:8443')
+    o <- opal.login(username = 'administrator', password = 'password', url = 'https://localhost:8443')
     # To verify if the connexion with Opal works,
     # get the list of all projects
     opal.datasources(o)
