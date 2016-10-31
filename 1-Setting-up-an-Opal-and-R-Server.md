@@ -85,6 +85,7 @@ Alternatively see [OBiBa RPM repository](http://www.obiba.org/pages/rpm/) instru
 ## CONFIGURATION, ADMINISTRATION AND EXECUTION OF OPAL
 
 ### OPTIONS FOR JAVA VIRTUAL MACHINE
+
 Default configuration of Opal is usually not suitable for a production server. More specifically, the Opal application is allocated a maximum of 2GB of RAM by default which could be not enough for operating on large datasets.
 
 To increase the allocated memory edit the file ```/etc/default/opal``` and modify the value
@@ -101,14 +102,14 @@ For troubleshooting, the log files to be inspected are located in ```/var/log/op
 Opal offers many configuration possibilities (see Opal documentation for more details):
 
 * Some are file-based (located in the folder ```/etc/opal```)
-*Others are accessible from the web application interface (located at ```https://<host>:8443```)
+* Others are accessible from the web application interface (located at ```https://<host>:8443```)
 
 # INSTALLING R SERVER
 
 The R server consists of several pieces of software:
-• ```R``` is the R language interpreter,
-• ```Rserve``` is an R package that allows to start an R session from a distant connection,
-• ```R Server Admin``` is a Java-based application that allows to start and stop ```Rserve``` from a distant connection.
+* ```R``` is the R language interpreter,
+* ```Rserve``` is an R package that allows to start an R session from a distant connection,
+* ```R Server Admin``` is a Java-based application that allows to start and stop ```Rserve``` from a distant connection.
 
 The latest R server installation recommendations are available online in the [R Server Installation Guide](https://wiki.obiba.org/display/OPALDOC/R+Server+Installation+Guide).
 
@@ -120,6 +121,7 @@ The latest R server installation recommendations are available online in the [R 
 | R| >= 3.1.x| Statistical analysis engine| [R CRAN](http://cran.r-project.org/)|
 
 ## INSTALLATION OF R SERVER
+
 A Debian package is provided to conveniently install all the softwares required to build an R server that is ready to be used by Opal.
 The default R provided by the Linux distribution is not the latest one: the R Debian repository is to be added first.
 
