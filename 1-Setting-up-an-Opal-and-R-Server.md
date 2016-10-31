@@ -1,11 +1,3 @@
-This section explains in details how to install and configure both Opal, R and a database application.
-Opal will be used as the core data warehouse in your installation. Opal provides all the necessary tools to import, transform and describe data. Note that Opal is not a database: Opal needs to connect to a database application to store its data.
-
-R provides a software environment for statistical computing and graphics. R will be used as a server: Opal will connect to this server to control remote accesses, push data to be analysed and retrieve results.
-The instructions given assume that Opal, R and the database servers will be deployed on Ubuntu 14.04 LTS. These applications can also be installed on other Debian-like Linux distributions (Debian 7 for instance). Packages for Fedora-like Linux distributions (Fedora, CentOS 6 or 7) are also available: alternative installation instructions for these systems are provided as reference to the relevant installation guides.
-
-Most of the following instructions and related information are taken from [Opal Server Administrator Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Server+Administrator+Guide). Please refer to this online documentation for updated information.
-
 #HARDWARE REQUIREMENTS
 Although it is possible to install Opal, R and the database applications on different machines, this documentation assumes that these different software will be installed on the same host. As a consequence the hardware requirements must satisfy the combination of these three applications.
 
