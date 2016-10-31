@@ -73,7 +73,7 @@ The data dictionary details information for each variable to enhance comprehensi
 
 ___
 
-Note that if you prefer to work in SPSS, then it is possible to use a native SPSS file directly rather than recreating the information in Excel.
+Note that if you prefer to work in SPSS, then it is possible to use a native SPSS file directly rather than recreating the information in Excel. If you are able to convert your data to SPSS format, then this is recommended as the upload process is simpler.
 
 ___
 
