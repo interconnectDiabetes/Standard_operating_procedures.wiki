@@ -39,7 +39,7 @@ If your data are in **SAS** or **Stata** format, then there are some options for
 
 Otherwise:
 
-* **Stata** - download and run this script to generate the CSV file and matching data dictionary.
+* **Stata** - download and run [this script](https://github.com/interconnectDiabetes/opal_file_gen) to generate the CSV file and matching data dictionary.
 
 * **SAS** - if your formats are stored as a format catalogue, then it is possible to use a ```PROC EXPORT``` statement to convert to an SPSS file with value labels etc. incorporated. Contact InterConnect Technical Support if more information is required. 
 
