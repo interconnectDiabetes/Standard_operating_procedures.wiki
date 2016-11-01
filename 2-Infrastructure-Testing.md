@@ -6,7 +6,7 @@ The tests you will perform on Opal are quite simple:
 2. You will make some calculations on this dataset from a distant computer. These calculations will be made using R, and success of this testing will guarantee that R Server Admin is properly installed.
 
 # GETTING THE TEST DATASET
-The test dataset (generated data) to be downloaded is [LifeLines.sav](http://wiki.obiba.org/download/attachments/23920726/LifeLines.sav?version=3&amp;modificationDate=1374072365000&amp;api=v2).
+The test dataset (generated data) to be downloaded is [LifeLines.sav](https://github.com/interconnectDiabetes/Standard_operating_procedures/raw/master/LifeLines.sav).
 
 # SETUP THE DATA FOR TESTING
 Opal’s administrative web interface can be accessed with any modern web browser by pointing it
