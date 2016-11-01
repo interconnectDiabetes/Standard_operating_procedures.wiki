@@ -29,9 +29,19 @@ These are the variables that need to be uploaded to Opal and will need to be in 
 
 While there are more than two different types of data file types, we will only cover the two most common formats for data import:
 
-* **CSV** is a “delimiter separated values” text file format. First row are the variable names, subsequent rows are the participant values. The first column is expected to be the **anonymous** participant identifier. **InterConnect technical support will  provide an EXAMPLE data file for your study to show what the structure looks like. It is important that you check the information in the file is correct or the variables will not be generated correctly.**
+* **CSV** is a “delimiter separated values” text file format. First row are the variable names, subsequent rows are the participant values. The first column is expected to be the **anonymous** participant identifier. **InterConnect technical support can provide an EXAMPLE data file for your study to show what the structure looks like. It is important that you check the information in the file is correct or the variables will not be generated correctly.**
 
 * **SPSS** source file must be a valid non-compressed binary file with a .sav extension. In Opal an SPSS file represents a table and its variables are used as the table's data dictionary. An Opal compatible SPSS file must have its first variable represent the **anonymous** identifiers. If this is not the case, before a file import, the identifier variable must be moved to the first position of the SPSS variable sheet. If you are an SPSS user, then this method is much quicker than preparing separate data and data dictionary files.
+
+If your data are in **SAS** or **Stata** format, then there are some options for reaching one of the formats above.
+
+**Stat/Transfer** can be used to convert to **SPSS** format, but you will need to purchase a license.
+
+Otherwise:
+
+* **Stata** - download and run this script to generate the CSV file and matching data dictionary.
+
+* **SAS** - if your formats are stored as a format catalogue, then it is possible to use a ```PROC EXPORT``` statement to convert to an SPSS file with value labels etc. incorporated. Contact InterConnect Technical Support if more information is required. 
 
 For more information about the available file based formats, see [Opal Datasource Types](http://wiki.obiba.org/display/OPALDOC/Datasource+Types) documentation.
 
@@ -73,7 +83,7 @@ The data dictionary details information for each variable to enhance comprehensi
 
 ___
 
-Note that if you prefer to work in SPSS, then it is possible to use a native SPSS file directly rather than recreating the information in Excel. If you are able to convert your data to SPSS format, then this is recommended as the upload process is simpler.
+Note that if you can convert your data to **SPSS** format, then it is possible to use a native SPSS file directly rather than recreating the information in Excel. If you are able to convert your data to SPSS format, then this is recommended as the upload process is simpler and you can ignore the rest of the section regarding data dictionaries.
 
 ___
 
