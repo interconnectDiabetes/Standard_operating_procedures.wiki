@@ -52,6 +52,10 @@ See detailed [MongoDB Ubuntu Installation Guide](https://docs.mongodb.com/master
 
 Alternatively see [MongoDB RedHat/CentOS Installation Guide](http://docs.mongodb.org/master/tutorial/install-mongodb-on-red-hat/).
 
+Opal requires to register two databases (that can be located in the same database server): one for the participant identifiers and one for their data.
+
+These do not have to be created in advance: you could just configure the databases in Opal at a later stage. However, it is recommended the access to the databases is restricted. See [MongoDB Database Creation](http://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MongoDB) or [MySQL Database Creation](http://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQLServerConfiguration) instructions for more details.
+
 #### MYSQL INSTALLATION
 
 MySQL database server can be installed using the following _apt_ command:
