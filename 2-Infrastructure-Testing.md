@@ -18,9 +18,9 @@ where ```<host>``` is the IP address or the host name where Opal is located on t
 
 ## CONFIGURING THE DATABASES
 
-Before proceeding, Opal storage databases have to be configured with the databases you created previously
+Before proceeding, Opal has to be configured with two databases. If you installed MongoDB, in the previous section you had the choice of creating the databases later, or pre-configuring with client access control (more secure).
 
-The database registration is done as follows:
+If you chose to create the databases later (:
 
 1. Login as an administrator in Opal web interface,
 2. A "Post-Install Configuration" page is displayed allowing to set up the Opal databases,
