@@ -18,18 +18,31 @@ where ```<host>``` is the IP address or the host name where Opal is located on t
 
 ## CONFIGURING THE DATABASES
 
-Before proceeding, Opal has to be configured with two databases. If you installed MongoDB, in the previous section you had the choice of creating the databases later, or pre-configuring with client access control (more secure).
+Before proceeding, Opal has to be configured with two databases. If you installed MongoDB in the previous section, you had the choice of creating the databases later, or pre-configuring with client access control (more secure). With MySQL you will have already created the databases.
 
-If you chose to create the databases later (:
+If you have already created the databases, you will need to use these details (database name, username, password) to register your databases.
+
+___
+***Hint:***
+If you have not yet created your MongoDB databases, the URL should look like:
+
+```mongodb://localhost:27017/YOUR_DATABASE_NAME```
+
+If you have already created your MongoDB databases, the URL should look like:
+
+```mongodb://localhost:27017/YOUR_DATABASE_NAME?authSource=admin```
+
+___
+
+Register the databases as follow:
 
 1. Login as an administrator in Opal web interface,
 2. A "Post-Install Configuration" page is displayed allowing to set up the Opal databases,
-3. In the "Identifiers Database" section, click on "Register" and select the database type of
-your choice (“SQL” or “MongoDB”).
+3. In the "Identifiers Database" section, click on "Register" and select the database type that you set up (“SQL” or “MongoDB”).
 4. Input information for the database: provide the name of the database along with
 connection information (URL, username and password) and save the settings.
-5. Do the same for the “Data Databases” (the database URL must be different from the one
-for the identifiers).
+5. Do the same for the “Data Databases”.
+
 
 ## UPLOADING DATA FOR TESTING
 
