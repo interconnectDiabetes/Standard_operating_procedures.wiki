@@ -23,15 +23,20 @@ Before proceeding, Opal has to be configured with two databases. If you installe
 If you have already created the databases, you will need to use these details (database name, username, password) to register your databases.
 
 ___
-***Hint:***
+
+**Hint:**
+
 If you have not yet created your MongoDB databases, the URL should look like:
 
-```mongodb://localhost:27017/YOUR_DATABASE_NAME```
+```
+mongodb://localhost:27017/YOUR_DATABASE_NAME
+```
 
 If you have already created your MongoDB databases, the URL should look like:
 
-```mongodb://localhost:27017/YOUR_DATABASE_NAME?authSource=admin```
-
+```
+mongodb://localhost:27017/YOUR_DATABASE_NAME?authSource=admin
+```
 ___
 
 Register the databases as follow:
