@@ -18,18 +18,10 @@ where ```<host>``` is the IP address or the host name where Opal is located on t
 
 ## CONFIGURING THE DATABASES
 
-Before proceeding, Opal storage databases have to be configured. If you already done this, go
-to the next section.
+Before proceeding, Opal storage databases have to be configured with the databases you created previously
 
-Otherwise, for being fully operational, Opal requires to register two databases (that can be located in the same database server): one for the participant identifiers and one for their data.
+The database registration is done as follows:
 
-First, prepare the databases in the database server:
-* One with name ```opal_ids```
-* One with name ```opal_data```
-
-Create a user with administrator privileges on these databases. See [MongoDB Database Creation](http://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MongoDB) or [MySQL Database Creation](http://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQLServerConfiguration) instructions for more details.
-
-Then databases registration is done as follows:
 1. Login as an administrator in Opal web interface,
 2. A "Post-Install Configuration" page is displayed allowing to set up the Opal databases,
 3. In the "Identifiers Database" section, click on "Register" and select the database type of
