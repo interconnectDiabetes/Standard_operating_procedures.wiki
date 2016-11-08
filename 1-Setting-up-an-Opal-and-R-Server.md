@@ -134,9 +134,14 @@ Then the R server installation is performed using the following commands:
     sudo apt-get install opal-rserver
     sudo service rserver restart
 
-Once done, the R server should be up and running. Default settings are usually enough for Opal to connect to this server.
-
 Alternatively see [CRAN RPM repository](https://cran.r-project.org/bin/linux/redhat/README) and [OBiBa RPM repository](http://www.obiba.org/pages/rpm/) instructions.
+
+
+## INSTALLATION OF RSERVE PACKAGES
+
+Rserve  is a R package that needs to be installed. This can be done within R by using the CRAN ```install``` command :
+
+    install.packages(c('Rserve', 'opal', 'ggplot2', 'opaladdons'), repos=c('http://cran.rstudio.com/', 'http://cran.obiba.org'), dependencies=TRUE)
 
 # SECURITY CONFIGURATION
 
