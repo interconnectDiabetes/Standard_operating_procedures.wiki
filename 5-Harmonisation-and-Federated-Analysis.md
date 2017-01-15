@@ -24,9 +24,9 @@ The Harmonisation user must be able to see the data dictionary and summaries of 
 |2. This should take you to the overview of the table,|![5-1-2-2](https://cloud.githubusercontent.com/assets/8521654/19856393/247428e6-9f71-11e6-9b9a-14f395c46c99.png)|
 |3. On the “Permissions” tab, click “Add Permission” and select “Add user permission…”, |![5-1-2-3](https://cloud.githubusercontent.com/assets/8521654/19856392/247386f2-9f71-11e6-8069-e1e280ffe204.png)|
 |4. In the name field, type ```Harmonisation```,|![5-1-2-4](https://cloud.githubusercontent.com/assets/8521654/19856390/24724eae-9f71-11e6-80fb-d5b24e10bac4.png)|
-|5. Leave the default* permission of “View dictionary and summaries” and save.|![5-1-2-5](https://cloud.githubusercontent.com/assets/8521654/19856389/247237ac-9f71-11e6-8887-b3c9eddb8d20.png)|
+|5. Change the default* permission to “Edit dictionary and view summaries” and save.|![5-1-2-5](https://cloud.githubusercontent.com/assets/8521654/21964095/a5866248-db3d-11e6-8107-1905c87b226b.png)|
 
-*depending on the agreement with the study, the permission “View dictionary and values” should be chosen instead
+*depending on the agreement with the study, a different permission may be required
 
 Then the Harmonisation user should be granted the permission to create a view in this project:
 
