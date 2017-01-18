@@ -24,26 +24,8 @@ Now we need to create a user account for an InterConnect user to be able to run 
 2.  Click on "Add User".
 3.  Select "Add user with certificate".
 4.  Give the user the name ```InterConnect```
-5.  Paste the following certificate into the box and click "Save" (copy the entire contents of the box below)
+5.  Contect InterConnect technical support to obtain the certificate for the project, paste the certificate into the box and click "Save"
 
-***
-
-    -----BEGIN CERTIFICATE-----
-    MIIChjCCAe+gAwIBAgIJAKuCGJpv/eZJMA0GCSqGSIb3DQEBCwUAMFwxCzAJBgNV
-    BAYTAkdCMRMwEQYDVQQIDApTb21lLVN0YXRlMSEwHwYDVQQKDBhJbnRlcm5ldCBX
-    aWRnaXRzIFB0eSBMdGQxFTATBgNVBAMMDEludGVyQ29ubmVjdDAeFw0xNTA3MDYw
-    OTMxMzJaFw0xNjA3MDUwOTMxMzJaMFwxCzAJBgNVBAYTAkdCMRMwEQYDVQQIDApT
-    b21lLVN0YXRlMSEwHwYDVQQKDBhJbnRlcm5ldCBXaWRnaXRzIFB0eSBMdGQxFTAT
-    BgNVBAMMDEludGVyQ29ubmVjdDCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEA
-    s0sZZ7P3fbN6Za3ZvtE2FCpxfjHJ1CD2HubE66sxsXidy7L6UvnXi2hDi4EtbkMJ
-    D1m4o3xwJxl1Vfu6RxPwHcjH4nqrYqMWl/Y+285X9/Oquh80ZgnP44qqtIdkzzY2
-    pmPXaagG4UQUS9pWcpmJzP3ECyJ16X6vNdg5n98iS+MCAwEAAaNQME4wHQYDVR0O
-    BBYEFLqDyLtdHxfZ/ZFqiXWeVoQZW5kPMB8GA1UdIwQYMBaAFLqDyLtdHxfZ/ZFq
-    iXWeVoQZW5kPMAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQELBQADgYEAqDBTA4PL
-    BXh8St4IENKkqp+U57lTMoFhbiyxifI/gF0jTjhjm8X3O3/TSKeLEKbAO5YyX7dc
-    CVJqmZftbDZAjwNeyWCvU4mK2xoUcolQIGZrXfsegzHAyYH+ZRq0Ddru2e0vOBfJ
-    u3FvoBt84oRaqLhlfZv7ZjivE0E9ZC8Vnms=
-    -----END CERTIFICATE-----
 
 # SET DATASHIELD PERMISSIONS
 
