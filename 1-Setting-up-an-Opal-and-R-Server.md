@@ -162,7 +162,7 @@ configured; a reverse proxy can also be setup),
 2. Allow SFTP connections to Opal through the port ```8022``` (this firewall rule is optional, as
 file upload can also be performed through ```HTTPS```),
 3. Allow a limited set of external IP addresses to connect to the
-host: ```131.111.251.165``` and ```131.111.251.227``` (for the analysis server and InterConnect
+host: ```131.111.251.165```, ```131.111.251.227``` and ```131.111.251.99``` (for the analysis server and InterConnect
 admin).
 
 The other services (R and database servers) must not be exposed. Opal server will access them
