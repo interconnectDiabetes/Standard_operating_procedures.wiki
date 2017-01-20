@@ -135,14 +135,11 @@ The default R provided by the Linux distribution is not the latest one: the R De
     echo 'deb https://cran.rstudio.com/bin/linux/ubuntu trusty/' | sudo tee /etc/apt/sources.list.d/cran.list
     sudo apt-get update
 
-Then the R server installation is performed using the following commands:
-
-    sudo apt-get install opal-rserver
-    sudo service rserver restart
-
-To make sure the R versions are up to date one should run:
+Then the R and R server installation is performed using the following commands:
 
     sudo apt-get install r-base r-base-dev
+    sudo apt-get install opal-rserver
+    sudo service rserver restart
     sudo apt-get update
 
 Alternatively see [CRAN RPM repository](https://cran.r-project.org/bin/linux/redhat/README) and [OBiBa RPM repository](http://www.obiba.org/pages/rpm/) instructions.
