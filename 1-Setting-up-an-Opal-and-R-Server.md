@@ -140,6 +140,11 @@ Then the R server installation is performed using the following commands:
     sudo apt-get install opal-rserver
     sudo service rserver restart
 
+To make sure the R versions are up to date one should run:
+
+    sudo apt-get install r-base r-base-dev
+    sudo apt-get update
+
 Alternatively see [CRAN RPM repository](https://cran.r-project.org/bin/linux/redhat/README) and [OBiBa RPM repository](http://www.obiba.org/pages/rpm/) instructions.
 
 
