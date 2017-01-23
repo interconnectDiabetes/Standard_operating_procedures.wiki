@@ -70,10 +70,10 @@ Finalise the installation by following the recommended [MySQL server configurati
 
 ## INSTALLATION OF OPAL
 
-Latest Opal server installation recommendations are available online in the [Opal Installation
-Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Installation+Guide).
+<!-- Latest Opal server installation recommendations are available online in the [Opal Installation
+Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Installation+Guide). --> 
 
-Once installed the Opal server is up and running (though not fully configured).
+
 
 **Prerequisite:** The package ```apt-transport-https``` is required for OBiBa’s repository to communicate through HTTPS. If you don’t have it installed on your system, install it via:
 
@@ -87,6 +87,8 @@ Then run the following commands to register the OBiBa Debian packages repository
     sudo apt-get install opal
 
 Alternatively see [OBiBa RPM repository](http://www.obiba.org/pages/rpm/) instructions.
+
+Once installed the Opal server is up and running (though not fully configured).
 
 ## CONFIGURATION, ADMINISTRATION AND EXECUTION OF OPAL
 
@@ -147,9 +149,17 @@ Alternatively see [CRAN RPM repository](https://cran.r-project.org/bin/linux/red
 
 ## INSTALLATION OF RSERVE PACKAGES
 
-Rserve  is a R package that needs to be installed. This can be done within R by using the CRAN ```install``` command :
+Rserve is a R package that needs to be installed. This can be done within R by using the CRAN ```install``` command :
+
+    sudo R
+
+then within the R console:
 
     install.packages(c('Rserve', 'opal', 'ggplot2', 'opaladdons'), repos=c('http://cran.rstudio.com/', 'http://cran.obiba.org'), dependencies=TRUE)
+
+Exit R with 
+
+    quit()
 
 # SECURITY CONFIGURATION
 
