@@ -54,6 +54,7 @@ DataSHIELD users will need to be given permission to connect via DataSHIELD:
 2. Click “Add Permission”, and select “Add user permission”,
 3. Type the name chosen above in the name box,
 4. Leave the default selection of “Use” and save.
+
 ## Give DataSHIELD users permission to analyse data
 
 Now it is necessary to set up the permissions for the DataSHIELD user on the project (similar to when running the tests in Section 3):
