@@ -186,11 +186,11 @@ locally.
 
 Opal users are managed centrally from an InterConnect server, although permissions for these users are set locally for each Opal instance. In this section we will edit the Opal configuration file to connect to the authentication server.
 
-1. Edit the Opal config file:
+Edit the Opal config file:
 
     ```sudo vim /etc/opal/opal-config.properties```
 
-2. In the appropriate section, set the following values:
+In the appropriate section, set the following values:
 
     # Obiba Authentication Realm for single sign-on support
     #
@@ -200,7 +200,7 @@ Opal users are managed centrally from an InterConnect server, although permissio
     org.obiba.realm.service.name=opal
     org.obiba.realm.service.key=opal
 
-3. Restart Opal
+Restart Opal
 
     sudo service opal restart
 
