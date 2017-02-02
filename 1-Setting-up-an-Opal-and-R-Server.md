@@ -192,16 +192,16 @@ Opal users are managed centrally from an InterConnect server, although permissio
 
 2. In the appropriate section, set the following values:
 
-    ```##```
-    ```# Obiba Authentication Realm for single sign-on support```
-    ```##```
+    \##
+    # Obiba Authentication Realm for single sign-on support
+    ##
     
-    ```# Agate server URL```
-    ```org.obiba.realm.url=https://studies.interconnect-diabetes.eu/authenticate```
+    # Agate server URL
+    org.obiba.realm.url=https://studies.interconnect-diabetes.eu/authenticate
     
-    ```# Opal server identification```
-    ```org.obiba.realm.service.name=opal```
-    ```org.obiba.realm.service.key=opal```
+    # Opal server identification
+    org.obiba.realm.service.name=opal
+    org.obiba.realm.service.key=opal
 
 3. Restart Opal
 
