@@ -192,7 +192,7 @@ Opal users are managed centrally from an InterConnect server, although permissio
 
 2. In the appropriate section, set the following values:
 
-    `##`
+    ```##
     # Obiba Authentication Realm for single sign-on support
     ##
     
@@ -201,7 +201,7 @@ Opal users are managed centrally from an InterConnect server, although permissio
     
     # Opal server identification
     org.obiba.realm.service.name=opal
-    org.obiba.realm.service.key=opal
+    org.obiba.realm.service.key=opal```
 
 3. Restart Opal
 
