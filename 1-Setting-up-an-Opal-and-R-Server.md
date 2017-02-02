@@ -192,8 +192,8 @@ Opal users are managed centrally from an InterConnect server, although permissio
 
 2. In the appropriate section, set the following values:
 
-    ```##```
-    ```# Obiba Authentication Realm for single sign-on support```
+    ##
+    # Obiba Authentication Realm for single sign-on support
     ```##```
     
     # Agate server URL
