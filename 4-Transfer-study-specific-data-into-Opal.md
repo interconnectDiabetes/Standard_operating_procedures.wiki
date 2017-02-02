@@ -115,7 +115,7 @@ In Opal, a project is the workspace for managing tables of data. Opal can suppor
 1. Go to the "Projects" page.
 2. Add a Project by clicking on the "Add Project" button. Then, in the "Add Project" popup window,
 
-   a. Enter a suitable name in the name field (InterConnect technical support can advise),
+   a. Enter a suitable name in the name field (e.g. XYZ_DIAB_CHILD for a project for study XYZ that will investigate diabetes in children),
 
    b. Select the database you created in section 2 as the project’s data store,
 
