@@ -188,7 +188,7 @@ Opal users are managed centrally from an InterConnect server, although permissio
 
 1. Edit the Opal config file:
 
-    sudo vim /etc/opal/opal-config.properties
+    ```sudo vim /etc/opal/opal-config.properties```
 
 2. In the appropriate section, set the following values:
 
