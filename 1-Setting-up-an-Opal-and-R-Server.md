@@ -16,7 +16,7 @@ Note also that R works in memory, then make sure the server has enough RAM for s
 This section is about installing both Opal and an associated database application.
 
 ## SOFTWARE REQUIREMENTS
-The following softwares must be installed on your server before you install Opal.
+The following software must be installed on your server before you install Opal.
 
 **Note:** At least one database management system must be installed. It can be either [MongoDB](https://www.mongodb.com/), [MySQL](https://www.mysql.com/) or both. Unless you have specific needs or constraints, MongoDB is recommended.
 
@@ -79,7 +79,7 @@ Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Installation+Guide). -->
 
 ```sudo apt-get install apt-transport-https```
 
-Then run the following commands to register the OBiBa Debian packages repository where Opal and other tools lies and install Opal server:
+Then run the following commands to register the OBiBa Debian packages repository where Opal and other tools are hosted, and to install Opal server:
 
     wget -q -O - https://pkg.obiba.org/obiba.org.key | sudo apt-key add -
     echo 'deb https://pkg.obiba.org stable/' | sudo tee /etc/apt/sources.list.d/obiba.list
@@ -130,8 +130,8 @@ The latest R server installation recommendations are available online in the [R 
 
 ## INSTALLATION OF R SERVER
 
-A Debian package is provided to conveniently install all the softwares required to build an R server that is ready to be used by Opal.
-The default R provided by the Linux distribution is not the latest one: the R Debian repository is to be added first.
+A Debian package is provided to conveniently install all the software required to build an R server that is ready to be used by Opal.
+The default R provided by the Linux distribution is not the latest one: the R Debian repository needs to be added first.
 
     sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9
     echo 'deb https://cran.rstudio.com/bin/linux/ubuntu trusty/' | sudo tee /etc/apt/sources.list.d/cran.list
@@ -163,6 +163,8 @@ Exit R with
 
 # SECURITY CONFIGURATION
 
+## FIREWALL SETTINGS
+
 Several servers are running on your system, but only a limited number of services should be
 exposed. The communication to these services must be encrypted and can be restricted to a
 limited set of clients.
@@ -172,12 +174,40 @@ The following firewall rules must be applied:
 1. Allow HTTPS connections to Opal through the port ```8443``` (this port number can be
 configured; a reverse proxy can also be setup),
 2. Allow SFTP connections to Opal through the port ```8022``` (this firewall rule is optional, as
-file upload can also be performed through ```HTTPS```),
+file upload can also be performed through ```https```),
 3. Allow a limited set of external IP addresses to connect to the
 host: ```131.111.251.165```, ```131.111.251.227``` and ```131.111.251.99``` (for the analysis server and InterConnect
 admin).
 
-The other services (R and database servers) must not be exposed. Opal server will access them
+The other services (R and database servers) must not be exposed externally. Opal server will access them
 locally.
 
-Advanced security setting that can be considered is to restrict the supported encryption protocols and algorithms used by Opal server when communicating through ```HTTPS```. This can be achieved at Opal and/or Java levels. See Opal server documentation for more details.
+## AUTHENTICATION SERVER SETTINGS
+
+Opal users are managed centrally from an InterConnect server, although permissions for these users are set locally for each Opal instance. In this section we will edit the Opal configuration file to connect to the authentication server.
+
+1. Edit the Opal config file:
+
+    sudo vim /etc/opal/opal-config.properties
+
+2. In the appropriate section, set the following values:
+
+    ##
+    # Obiba Authentication Realm for single sign-on support
+    ##
+    
+    # Agate server URL
+    org.obiba.realm.url=https://studies.interconnect-diabetes.eu/authenticate
+    
+    # Opal server identification
+    org.obiba.realm.service.name=opal
+    org.obiba.realm.service.key=opal
+
+3. Restart Opal
+
+    sudo service opal restart
+
+
+## HTTPS SETTINGS
+
+```https``` is used by Opal to ensure encrypted communication with clients. A self-signed certificate is generated and used by Opal by default. Ideally, a certificate signed by a Certification Authority should be obtained and installed
