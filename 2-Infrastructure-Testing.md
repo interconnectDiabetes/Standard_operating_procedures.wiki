@@ -1,9 +1,9 @@
-In this section are instructions for cohorts to set up a test dataset on their server that we can test against.
+This section contains instructions for setting up a test dataset on the server to run tests against.
 
-The tests you will perform on Opal are quite simple:
+The tests that will be performed on Opal are:
 
-1. You will upload a test dataset in Opal. This will ensure that Opal is correctly configured, that it is properly connected to its database, and that it can be administered through its web interface.
-2. You will make some calculations on this dataset from a distant computer. These calculations will be made using R, and success of this testing will guarantee that R Server Admin is properly installed.
+1. Uploading a test dataset in Opal. This will ensure that Opal is correctly configured, that it is properly connected to its database, and that it can be administered through its web interface.
+2. Performing some calculations on this dataset from a distant computer. These calculations will be made using R, and success of this testing will guarantee that R Server Admin is properly installed.
 
 # GETTING THE TEST DATASET
 The test dataset (generated data) to be downloaded is [LifeLines.sav](https://github.com/interconnectDiabetes/Standard_operating_procedures/raw/master/LifeLines.sav).
@@ -18,7 +18,7 @@ where ```<host>``` is the IP address or the host name where Opal is located on t
 
 ## CONFIGURING THE DATABASES
 
-Before proceeding, Opal has to be configured with two databases. If you installed MongoDB in the previous section, you had the choice of creating the databases later, or pre-configuring with client access control (more secure). With MySQL you will have already created the databases.
+Before proceeding, Opal has to be configured with two databases. If you installed MongoDB in the previous section, you had the choice of creating the databases later, or pre-configuring with client access control (more secure - see [MongoDB Database Creation](http://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MongoDB)). With MySQL you will have already created the databases.
 
 If you have already created the databases, you will need to use these details (database name, username, password) to register your databases.
 
