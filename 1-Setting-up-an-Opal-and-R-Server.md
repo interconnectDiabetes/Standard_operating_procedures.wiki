@@ -184,7 +184,7 @@ locally.
 
 ## AUTHENTICATION SERVER SETTINGS
 
-Opal users are managed centrally from an InterConnect server, although permissions for these users are set locally for each Opal instance. In this section we will edit the Opal configuration file to connect to the authentication server.
+Opal users can be managed centrally from an InterConnect server, although permissions for these users are set locally for each Opal instance. In this section we will edit the Opal configuration file to connect to the authentication server.
 
 1. Edit the Opal config file:
 
