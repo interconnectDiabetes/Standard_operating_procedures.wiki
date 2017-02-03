@@ -212,4 +212,10 @@ Opal users are managed centrally from an InterConnect server, although permissio
 
 ## HTTPS SETTINGS
 
-```https``` is used by Opal to ensure encrypted communication with clients. A self-signed certificate is generated and used by Opal by default. Ideally, a certificate signed by a Certification Authority should be obtained and installed
+### INTRODUCTION
+
+```https``` is used by Opal to communicate with clients over an encrypted connection. There are two possibilities for setting up ```https```.
+
+The most secure option is to obtain a certificate signed by a Certification Authority and install this on your server, which is best practice used on websites that require secure communication. There is a small cost associated with obtaining a signed certificate, and there is some additional work to set up a DNS entry for your server to be able to use the certificate. 
+
+Alternatively, a self-signed certificate is generated and used by Opal by default. A copy of this can be sent to InterConnect technical support and placed in the certificate store on the InterConnect analysis server. This offers improved security over blindly accepting a self-signed certificate, but is less secure than using a certificate signed by a Certification Authority
