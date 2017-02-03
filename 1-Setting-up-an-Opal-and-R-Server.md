@@ -188,7 +188,7 @@ Opal users are managed centrally from an InterConnect server, although permissio
 
 Edit the Opal config file:
 
-    ```sudo vim /etc/opal/opal-config.properties```
+    sudo vim /etc/opal/opal-config.properties
 
 In the appropriate section, set the following values:
 
@@ -200,7 +200,7 @@ In the appropriate section, set the following values:
     org.obiba.realm.service.name=opal
     org.obiba.realm.service.key=opal
 
-Restart Opal
+Restart Opal:
 
     sudo service opal restart
 
