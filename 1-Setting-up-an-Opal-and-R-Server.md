@@ -188,25 +188,27 @@ Opal users are managed centrally from an InterConnect server, although permissio
 
 1. Edit the Opal config file:
 
-```sudo vim /etc/opal/opal-config.properties```
+   ```sudo vim /etc/opal/opal-config.properties```
 
 2. In the appropriate section, set the following values:
-```##
-# Obiba Authentication Realm for single sign-on support
-##
 
-# Agate server URL
-org.obiba.realm.url=https://studies.interconnect-diabetes.eu/authenticate
-
-# Opal server identification
-org.obiba.realm.service.name=opal
-org.obiba.realm.service.key=opal
-```
+   ```##
+   # Obiba Authentication Realm for single sign-on support
+   ##
+   
+   # Agate server URL
+   org.obiba.realm.url=https://studies.interconnect-diabetes.eu/authenticate
+   
+   # Opal server identification
+   org.obiba.realm.service.name=opal
+   org.obiba.realm.service.key=opal
+   ```
 
 3. Restart Opal:
-```
-sudo service opal restart
-```
+
+   ```
+   sudo service opal restart
+   ```
 
 ## HTTPS SETTINGS
 
