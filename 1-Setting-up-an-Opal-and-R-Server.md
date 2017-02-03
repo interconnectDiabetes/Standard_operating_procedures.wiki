@@ -198,8 +198,10 @@ sudo vim /etc/opal/opal-config.properties
 ##
 # Obiba Authentication Realm for single sign-on support
 ##
+
 # Agate server URL
 org.obiba.realm.url=https://studies.interconnect-diabetes.eu/authenticate
+
 # Opal server identification
 org.obiba.realm.service.name=opal
 org.obiba.realm.service.key=opal
