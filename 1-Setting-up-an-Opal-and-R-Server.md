@@ -190,7 +190,7 @@ Opal users are managed centrally from an InterConnect server, although permissio
 
     sudo vim /etc/opal/opal-config.properties
 
-In the appropriate section, set the following values:
+2. In the appropriate section, set the following values:
 
     # Obiba Authentication Realm for single sign-on support
     #
