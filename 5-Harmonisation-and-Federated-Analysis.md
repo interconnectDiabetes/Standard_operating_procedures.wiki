@@ -24,7 +24,7 @@ Now a view of the data must be created, where the study-specific variables will 
 
 |||
 |---|---|
-|1. Go to the project page, _tables_ section,|![5-1-2-6](https://cloud.githubusercontent.com/assets/8521654/19856603/1a7e8056-9f72-11e6-91c9-63f9290e2d0d.png))|
+|1. Go to the project page, _tables_ section,|![5-1-2-6](https://cloud.githubusercontent.com/assets/8521654/19856603/1a7e8056-9f72-11e6-91c9-63f9290e2d0d.png)|
 |2. Click the Add Table button and choose “Add view…”,|![image](https://cloud.githubusercontent.com/assets/8521654/22739615/3fcd9910-ee04-11e6-8d57-8eeecbe89ba3.png)|
 |3. In the name field, type a name for the view (you could append '_harm' to your previous table name), |![image](https://cloud.githubusercontent.com/assets/8521654/22739670/8438bd00-ee04-11e6-91d9-5a8f118ce8a5.png)|
 |4. Start typing the name of the data table you created in section 4. An autocomplete dropdown should appear and you can click on your table. Then click "Save" and the view will be created|![image](https://cloud.githubusercontent.com/assets/8521654/22739733/dc26ddbc-ee04-11e6-9d45-526701bde1e2.png)|
@@ -44,7 +44,7 @@ Contact InterConnect technical support to obtain the usernames that will need to
 Now it is necessary to set up the permissions for the DataSHIELD users on the project (similar to when running the tests in Section 3):
 
 1. Go to the project page, tables section,
-2. Go the harmonised view page,
+2. Go the harmonised view page that you created above,
 3. On the “Permissions” tab, click “Add Permission” and select “Add user permission”,
 4. Enter the name of the user,
 5. Leave the default permission of “View dictionary and summaries”, and save.
