@@ -2,7 +2,7 @@ This section describes the steps that are necessary to implement harmonisation a
 
 # HARMONISATION
 
-Harmonisation requires the consortium agree on algorithms that, when applied to each dataset, will result in a common set of variables across all studies in the consortium. These algorithms are then coded in JavaScript on the server. Since writing the code in JavaScript is specialist knowledge, this can initially be done by the InterConnect team. To do this they will need a username that has sufficient permissions to set up the algorithms without being able to see the individual level data (higher privileges can be granted by the study).
+Harmonisation requires the consortium agree on algorithms that, when applied to each dataset, will result in a common set of variables across all studies in the consortium. These algorithms are then coded in JavaScript on the server. Since writing the code in JavaScript is specialist knowledge, this can initially be done by the InterConnect team. To do this they will need a username that has sufficient permissions to set up the algorithms without being able to see the individual level data (higher privileges can be granted by the study). Please contact the InterConnect technical team to arrange which usernames should be used.
 
 ## Give Harmonisation User Permissions
 
@@ -24,14 +24,14 @@ Then the Harmonisation user should be granted the permission to create a view in
 |---|---|
 |1. Go to the project page, _tables_ section,|![5-1-2-6](https://cloud.githubusercontent.com/assets/8521654/19856603/1a7e8056-9f72-11e6-91c9-63f9290e2d0d.png))|
 |2. On the “Permissions” tab, click “Add Permission” and select “Add user permission”,|![5-1-2-7](https://cloud.githubusercontent.com/assets/8521654/19856604/1a7fe590-9f72-11e6-97e2-3763019c2d7c.png))|
-|3. In the name field, type ```Harmonisation```, |![5-1-2-8](https://cloud.githubusercontent.com/assets/8521654/19856605/1a81de0e-9f72-11e6-830e-9c8f7707d091.png)|
+|3. In the name field, type the name of the user(s) that was agreed with the InterConnect team, |![5-1-2-8](https://cloud.githubusercontent.com/assets/8521654/19856605/1a81de0e-9f72-11e6-830e-9c8f7707d091.png)|
 |4. Leave the default permission of “Add table”, and save.|![5-1-2-9](https://cloud.githubusercontent.com/assets/8521654/19856602/1a655482-9f72-11e6-8219-ad1806231137.png)|
 
-The view that will be added by the ```Harmonisation``` user will transform the variables of the study-specific table into the harmonised variables (without compromising the individual level data).
+The view that will be added by the harmonisation user will transform the variables of the study-specific table into the harmonised variables (without compromising the individual level data).
 
 ## DataSHIELD Users
 
-Contact InterConnect technical support to obtained the usernames that will need to be given permission to run analyses on the data.
+Contact InterConnect technical support to obtain the usernames that will need to be given permission to run analyses on the data.
 
 DataSHIELD users will need to be given permission to connect via DataSHIELD:
 
