@@ -67,7 +67,9 @@ It is recommended that you perform the following checks to avoid problems later 
 
 ## CREATE DATA FILE
 
-You will need to develop a new data file with the required variables (as detailed by the InterConnect harmonization team) and data. The first row of the table should be used for the variable names. Watch out for trailing spaces in variable names as this can cause problems later on. The naming of the data file should indicate the study and data release it belongs to so that it is possible to identify where the data was sourced from.
+You will need to develop a new data file with the required variables (as detailed by the InterConnect harmonization team) and data.
+
+**If you are creating a CSV file (not SPSS)** the first row of the table should be used for the variable names. Watch out for trailing spaces in variable names as this can cause problems later on. The naming of the data file should indicate the study and data release it belongs to so that it is possible to identify where the data was sourced from.
 
 ___
 
