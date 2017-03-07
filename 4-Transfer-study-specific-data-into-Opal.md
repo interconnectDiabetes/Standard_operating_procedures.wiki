@@ -67,7 +67,7 @@ It is recommended that you perform the following checks to avoid problems later 
 
 ## CREATE DATA FILE
 
-You will need to develop a new data file with the required variables (as detailed by the InterConnect harmonization team) and data.
+You will need to develop a new data file with the required variables (as detailed by the InterConnect harmonization team) and data. Here is [an example](https://github.com/interconnectDiabetes/Standard_operating_procedures/blob/master/my_table_name.csv).
 
 **If you are creating a CSV file (not SPSS)** the first row of the table should be used for the variable names. Watch out for trailing spaces in variable names as this can cause problems later on. The naming of the data file should indicate the study and data release it belongs to so that it is possible to identify where the data was sourced from.
 
@@ -91,7 +91,7 @@ ___
 
 ## STRUCTURE OF THE DATA DICTIONARY FILE
 
-The data dictionary information required for each study variable is presented in table 1. Data dictionary information can be  updated directly in Opal or uploaded to Opal in an Excel file (recommended). **InterConnect technical support can assist with the generation of this file, for example by providing or running Stata scripts to create the file directly from Stata**
+The data dictionary information required for each study variable is presented in table 1, and an example file can be found [here](https://github.com/interconnectDiabetes/Standard_operating_procedures/blob/master/example_datadictionary.xlsx). Data dictionary information can be  updated directly in Opal or uploaded to Opal in an Excel file (recommended). **InterConnect technical support can assist with the generation of this file, for example by providing or running Stata scripts to create the file directly from Stata**
 
 **Table 1:** Data dictionary information to be documented for each study-specific variable
 
