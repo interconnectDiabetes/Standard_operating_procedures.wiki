@@ -14,9 +14,18 @@ Please log into the Opal web interface using the administrator credentials.
 
 Then go to the **Administration** tab on the upper right hand corner
 
+![adga](https://cloud.githubusercontent.com/assets/3254542/22337814/c9365d9e-e3dd-11e6-838f-3f7f527c9a71.JPG)
+
 Click on DataSHIELD link. This will take you to the DataSHIELD options for your opal instance. We want to install the additional datashield functionality there
 
+![datashildbuttion](https://cloud.githubusercontent.com/assets/3254542/24656024/9cde9e56-1938-11e7-8c89-aef45d23479c.JPG)
+
 Once inside the Adminstration/DataSHIELD page please click on the `+Add Package` button. This will bring a pop up prompt
+
+![datashield_page](https://cloud.githubusercontent.com/assets/3254542/24656050/b870dee0-1938-11e7-98fb-86d59869b801.JPG)
+
 1. Click *Install a specific DataSHIELD package* and write the name **dsBetaTest**
 2. Click on the *Advanced Options* and provide `13be0d7339321ef7c1fc88249d8522c673a8fb43` as the Git reference
 3. Click Install
+
+![dsbetatest](https://cloud.githubusercontent.com/assets/3254542/24656104/f176b0e8-1938-11e7-8b61-cfdb53c68df4.JPG)
