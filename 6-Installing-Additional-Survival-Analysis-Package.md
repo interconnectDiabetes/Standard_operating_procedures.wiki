@@ -24,8 +24,10 @@ Once inside the Adminstration/DataSHIELD page please click on the `+Add Package`
 
 ![datashield_page](https://cloud.githubusercontent.com/assets/3254542/24656050/b870dee0-1938-11e7-98fb-86d59869b801.JPG)
 
-1. Click *Install a specific DataSHIELD package* and write the name **dsBetaTest**
+1. Click *Install a specific DataSHIELD package* and write the name **dsBetaTest** 
 2. Click on the *Advanced Options* and provide `13be0d7339321ef7c1fc88249d8522c673a8fb43` as the Git reference
 3. Click Install
 
 ![dsbetatest](https://cloud.githubusercontent.com/assets/3254542/24656104/f176b0e8-1938-11e7-8b61-cfdb53c68df4.JPG)
+
+You have now successfully completed installing the survival package into Opal!
