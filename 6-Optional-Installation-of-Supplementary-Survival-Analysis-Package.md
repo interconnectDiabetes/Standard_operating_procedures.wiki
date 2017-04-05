@@ -1,6 +1,6 @@
 # Prerequisites
 
-In order for this installation to be performed a minimum of steps 0 to 3 are required. However its recommended that steps 0-4 are performed prior to this page. For collaborators who have used the SOP and been advised to visit this page, you are in the right place.
+In order for this installation to be performed a minimum of steps 0 to 3 are required. However its recommended that steps 0-4 are performed prior to this page. For collaborators who have used a set of instructions in PDF format and been advised to visit this page, you are in the right place.
 
 # Overview
 
@@ -30,4 +30,10 @@ Once inside the Adminstration/DataSHIELD page please click on the `+Add Package`
 
 ![dsbetatest](https://cloud.githubusercontent.com/assets/3254542/24656104/f176b0e8-1938-11e7-8b61-cfdb53c68df4.JPG)
 
+In a few moments the pop up will disappear and you will be taken back to the Administration/DataSHIELD page where you will see the dsBetaTest package amongst the other DataSHIELD packages.
+
+![itsthere](https://cloud.githubusercontent.com/assets/3254542/24700937/a4b97b6a-19f0-11e7-9166-ea818ff8cc3b.JPG)
+
+
 You have now successfully completed installing the survival package into Opal!
+
