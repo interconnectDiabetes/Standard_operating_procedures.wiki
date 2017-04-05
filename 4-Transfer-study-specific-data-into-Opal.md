@@ -143,7 +143,7 @@ An empty table can be created from the data dictionary Excel file. **This sectio
 
 After creating the empty table, it needs to be populated with your data. Depending on whether you are using a CSV (Excel) file or SPSS file, the steps are slightly different.
 
-### For a CSV file ### (can be created with Excel):
+#### For a CSV file (can be created with Excel):
 
 |||
 |---|---|
@@ -159,7 +159,7 @@ After creating the empty table, it needs to be populated with your data. Dependi
 
 *If this step is not done correctly, the data will not be inserted into your empty table. Instead a new table will be created that just contains text values.
 
-**For a SPSS file**, the process is almost identical to the CSV file but does not require the data dictionary step:
+#### For a SPSS file, the process is almost identical to the CSV file but does not require the data dictionary step:
 
 |||
 |---|---|
