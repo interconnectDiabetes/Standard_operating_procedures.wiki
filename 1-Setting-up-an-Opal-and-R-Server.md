@@ -1,4 +1,4 @@
-#HARDWARE REQUIREMENTS
+# HARDWARE REQUIREMENTS
 Although it is possible to install Opal, R and the database applications on different machines, this documentation assumes that these different software will be installed on the same host. As a consequence the hardware requirements must satisfy the combination of these three applications.
 
 | Component  | Requirement |
