@@ -5,7 +5,7 @@ ___
 
 # OVERVIEW
 
-This section will explain how to prepare data and a data dictionary that will be uploaded to Opal.
+This section will explain how to prepare data that will be uploaded to Opal.
 
 The following steps will be explained:
 
@@ -15,7 +15,7 @@ The following steps will be explained:
 4. Creating an empty table in the project by uploading the data dictionary
 5. Populating the empty table by uploading and importing the data file
 
-Note that for data that is available in the SPSS format, the dictionary and data can be contained in a single file. This reduces the amount of work that needs to be done and is recommended for SPSS users.
+Note that for data that is available in the SPSS, SAS or Stata formats, the dictionary and data can be contained in a single file. This reduces the amount of work that needs to be done and is recommended if possible.
 
 # PREPARE DATA FILE
 
@@ -27,23 +27,16 @@ These are the variables that need to be uploaded to Opal and will need to be in 
 
 ## DATA FILE TYPE
 
-While there are more than two different types of data file types, we will only cover the two most common formats for data import:
-
-* **CSV** is a “delimiter separated values” text file format. First row are the variable names, subsequent rows are the participant values. The first column is expected to be the **anonymous** participant identifier. **Note that this format requires a separate dictionary file to be generated (see below). InterConnect technical support can provide examples and help you generate these files**
+The following formats are available for data import:
 
 * **SPSS** source file must be a valid non-compressed binary file with a .sav extension. In Opal an SPSS file represents a table and its variables are used as the table's data dictionary. An Opal compatible SPSS file must have its first variable represent the **anonymous** identifiers. If this is not the case, before a file import, the identifier variable must be moved to the first position of the SPSS variable sheet. If you are an SPSS user, then this method is much quicker than preparing separate data and data dictionary files.
 
-If your data are in **SAS**, **Stata** or other format, then there are some options for reaching one of the formats above.
+* **Stata** source file must be a valid Stata file with suffix .dta. An Opal compatible Stata file must have its first variable represent the **anonymous** identifiers. If this is not the case, before a file import, the identifier variable must be moved to the first position of the dataset.
 
-**Stat/Transfer** can be used to convert to **SPSS** format, but you will need to purchase a license.
+* **SAS** source file must be a valid SAS file with suffix .sas7bdat. To capture category labelling, a corresponding .sas7bcat file is required. An Opal compatible SAS file must have its first variable represent the **anonymous** identifiers. If this is not the case, before a file import, the identifier variable must be moved to the first position of the dataset.
 
-Otherwise:
+* **CSV** is a “delimiter separated values” text file format. In the first row are the variable names, subsequent rows are the participant values. The first column is expected to be the **anonymous** participant identifier. **Note that this format requires a separate dictionary file to be generated (see below). InterConnect technical support can provide examples and help you generate these files**
 
-* **Stata** - download and run [this script](https://github.com/interconnectDiabetes/opal_file_gen) to generate the CSV file and matching data dictionary. Contact InterConnect Technical Support if more information is required.
-
-* **SAS** - if your formats are stored as a format catalogue, then it is possible to use a ```PROC EXPORT``` statement to convert to an SPSS file with value labels etc. incorporated. Contact InterConnect Technical Support if more information is required. 
-
-* Other data formats - please contact InterConnect Technical Support for advice.
 
 ## MANAGE DATA INCONSISTENCIES AND CREATE CLEAN DATASETS
 
@@ -65,19 +58,37 @@ It is recommended that you perform the following checks to avoid problems later 
 
 * Check variable names for leading or trailing spaces, and remove these. The TRIM function in Excel can be useful for this.
 
-## CREATE DATA FILE
+# CREATE NEW PROJECT
 
-You will need to develop a new data file with the required variables (as detailed by the InterConnect harmonization team) and data. Here is [an example](https://github.com/interconnectDiabetes/Standard_operating_procedures/blob/master/my_table_name.csv).
+In Opal, a project is the workspace for managing tables of data. Opal can support several projects and each project can have many tables. It is required to create a project before importing data into Opal.
 
-**If you are creating a CSV file (not SPSS)** the first row of the table should be used for the variable names. Watch out for trailing spaces in variable names as this can cause problems later on. The naming of the data file should indicate the study and data release it belongs to so that it is possible to identify where the data was sourced from.
+1. Go to the "Projects" page.
+2. Add a Project by clicking on the "Add Project" button. Then, in the "Add Project" popup window,
 
-___
+   a. Enter a suitable name in the name field (e.g. XYZ_DIAB_CHILD for a project for study XYZ that will investigate diabetes in children),
 
-**Keep note of the name that you choose for your data file for use the next section.**
+   b. Select the database you created in section 2 as the project’s data store,
 
-___
+   c. Save the project.
 
-# PREPARE DATA DICTIONARY FILE
+
+# UPLOADING DATA INTO OPAL - SPSS, SAS AND STATA
+
+### This section is not relevant if your data are in CSV and separate data dictionary format - please see the next section
+
+|||
+|---|---|
+|1. Go to the project page that you created previously,|![4-5-3-01](https://cloud.githubusercontent.com/assets/8521654/19857886/53348a6c-9f77-11e6-83c9-d4cfabd9a190.PNG)|
+|2. Click on the "Import" button to open the "Import Data" window,|![4-5-3-02](https://cloud.githubusercontent.com/assets/8521654/19857888/5350d852-9f77-11e6-94af-6a4060f200d3.PNG)|
+|3. For the "Data Format" drop-down, select "SPSS", "SAS" or "Stata" option and click on the "Next" button.|![4-5-3-03](https://cloud.githubusercontent.com/assets/8521654/19857889/53557bbe-9f77-11e6-80a2-feb800c8119d.PNG)|
+|4. Click "Browse", navigate to your user's home folder and select “Upload” to upload your data file,|![4-5-3-04](https://cloud.githubusercontent.com/assets/8521654/19857891/5359492e-9f77-11e6-90b2-6a8cadb5a366.PNG)|
+|5. Select the uploaded file, click “Select” and then “Next”,|![4-5-3-05](https://cloud.githubusercontent.com/assets/8521654/19857890/5355eb1c-9f77-11e6-9d56-60fe060f524c.PNG)|
+|6. Click on the "Next" button so that you skip the "Import Data" step (no need to enter a table name).|![4-5-3-06](https://cloud.githubusercontent.com/assets/8521654/19857892/535da6fe-9f77-11e6-829d-770ff2230b89.PNG)|
+|7. Tick the checkbox to the left of your table and click on the "Next" button.|![4-5-3-07](https://cloud.githubusercontent.com/assets/8521654/19857887/534edbce-9f77-11e6-828f-2f61f97141fc.PNG)|
+|8. Click on the "Next" button.|![4-5-3-08](https://cloud.githubusercontent.com/assets/8521654/19857894/53617f40-9f77-11e6-8624-adce2d164f2a.PNG)|
+|9. Click on the "Finish" button.|![4-5-3-09](https://cloud.githubusercontent.com/assets/8521654/19857893/536030fe-9f77-11e6-92a2-77523711f6a3.PNG)|
+
+# FOR CSV FILES ONLY - PREPARE DATA DICTIONARY FILE
 
 ## OVERVIEW OF THE DATA DICTIONARY FILE
 
@@ -110,24 +121,11 @@ The data dictionary information required for each study variable is presented in
 |*Category label*|Short description of the category (e.g.: <ul><li>1: _Type 1 diabetes_ </li><li>2: _Type 2 diabetes_</li><li>3: _Gestational diabetes_</li><li>8: _Prefers not to answer_</li><li>9: _Missing_</li></ul>|
 |*Missing*|Code assigned to each category identifying it as a missing value (e.g.:<ul><li>1: _Type 1 diabetes (Not missing = 0)_</li><li>2: _Type 2 diabetes (Not missing = 0)_</li><li>3: _Gestational diabetes (Not missing = 0)_</li><li>8: _Prefers not to answer (Missing = 1)_</li><li>9: _Missing (Missing = 1))_</li></ul>|
 
-# CREATE NEW PROJECT
-
-In Opal, a project is the workspace for managing tables of data. Opal can support several projects and each project can have many tables. It is required to create a project before importing data into Opal.
-
-1. Go to the "Projects" page.
-2. Add a Project by clicking on the "Add Project" button. Then, in the "Add Project" popup window,
-
-   a. Enter a suitable name in the name field (e.g. XYZ_DIAB_CHILD for a project for study XYZ that will investigate diabetes in children),
-
-   b. Select the database you created in section 2 as the project’s data store,
-
-   c. Save the project.
-
-# CREATING A TABLE AND UPLOADING DATA IN OPAL
+# FOR CSV FILES ONLY - CREATING A TABLE AND UPLOADING DATA IN OPAL
 
 ## CREATING AN EMPTY TABLE USING A DATA DICTIONARY IN OPAL
 
-An empty table can be created from the data dictionary Excel file. **This section can be skipped if you are using an SPSS file.** Below are the steps:
+An empty table can be created from the data dictionary Excel file. Below are the steps:
 
 |||
 |---|---|
@@ -158,17 +156,3 @@ After creating the empty table, it needs to be populated with your data. Dependi
 |9. Click “Finish”.<br>Your table should now be populated with the data.<br>This may take a while, but if you refresh the page the number of entities should start to increase.|![4-5-2-9](https://cloud.githubusercontent.com/assets/8521654/19810346/051f3164-9d25-11e6-87e3-0670b3766113.png)|
 
 *If this step is not done correctly, the data will not be inserted into your empty table. Instead a new table will be created that just contains text values.
-
-### For a SPSS file, the process is almost identical to the CSV file but does not require the data dictionary step:
-
-|||
-|---|---|
-|1. Go to the project page that you created previously,|![4-5-3-01](https://cloud.githubusercontent.com/assets/8521654/19857886/53348a6c-9f77-11e6-83c9-d4cfabd9a190.PNG)|
-|2. Click on the "Import" button to open the "Import Data" window,|![4-5-3-02](https://cloud.githubusercontent.com/assets/8521654/19857888/5350d852-9f77-11e6-94af-6a4060f200d3.PNG)|
-|3. For the "Data Format" drop-down, select "SPSS" option and click on the "Next" button.|![4-5-3-03](https://cloud.githubusercontent.com/assets/8521654/19857889/53557bbe-9f77-11e6-80a2-feb800c8119d.PNG)|
-|4. Click "Browse", navigate to your user's home folder and select “Upload” to upload your data file,|![4-5-3-04](https://cloud.githubusercontent.com/assets/8521654/19857891/5359492e-9f77-11e6-90b2-6a8cadb5a366.PNG)|
-|5. Select the uploaded file, click “Select” and then “Next”,|![4-5-3-05](https://cloud.githubusercontent.com/assets/8521654/19857890/5355eb1c-9f77-11e6-9d56-60fe060f524c.PNG)|
-|6. Click on the "Next" button so that you skip the "Import Data" step (no need to enter a table name).|![4-5-3-06](https://cloud.githubusercontent.com/assets/8521654/19857892/535da6fe-9f77-11e6-829d-770ff2230b89.PNG)|
-|7. Tick the checkbox to the left of your table and click on the "Next" button.|![4-5-3-07](https://cloud.githubusercontent.com/assets/8521654/19857887/534edbce-9f77-11e6-828f-2f61f97141fc.PNG)|
-|8. Click on the "Next" button.|![4-5-3-08](https://cloud.githubusercontent.com/assets/8521654/19857894/53617f40-9f77-11e6-8624-adce2d164f2a.PNG)|
-|9. Click on the "Finish" button.|![4-5-3-09](https://cloud.githubusercontent.com/assets/8521654/19857893/536030fe-9f77-11e6-92a2-77523711f6a3.PNG)|
