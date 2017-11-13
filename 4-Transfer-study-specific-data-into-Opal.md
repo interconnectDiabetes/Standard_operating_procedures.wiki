@@ -147,7 +147,11 @@ An empty table can be created from the data dictionary Excel file. Below are the
 
 After creating the empty table, using the dictionary, it needs to be populated with your data.
 
-### For a CSV file (can be created with Excel):
+___
+
+**IMPORTANT NOTE** - this section is only applicable if you cannot convert your data to SPSS, SAS or Stata format
+
+___
 
 |||
 |---|---|
