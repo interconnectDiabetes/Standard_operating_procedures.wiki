@@ -96,13 +96,13 @@ The data dictionary details information for each variable to enhance comprehensi
 
 ___
 
-**IMPORTANT NOTE** - if you can convert your data to **SPSS** format, then it is possible to use a native SPSS file directly rather than recreating the information in Excel. If you are able to convert your data to SPSS format, then this is recommended as the upload process is simpler and you can ignore the rest of the section regarding data dictionaries.
+**IMPORTANT NOTE** - the data dictionary is only applicable if you cannot convert your data to SPSS, SAS or Stata format
 
 ___
 
 ## STRUCTURE OF THE DATA DICTIONARY FILE
 
-The data dictionary information required for each study variable is presented in table 1, and an example file can be found [here](https://github.com/interconnectDiabetes/Standard_operating_procedures/blob/master/example_datadictionary.xlsx). Data dictionary information can be  updated directly in Opal or uploaded to Opal in an Excel file (recommended). **InterConnect technical support can assist with the generation of this file, for example by providing or running Stata scripts to create the file directly from Stata**
+The data dictionary information required for each study variable is presented in table 1, and an example file can be found [here](https://github.com/interconnectDiabetes/Standard_operating_procedures/blob/master/example_datadictionary.xlsx). Data dictionary information can be  updated directly in Opal or uploaded to Opal in an Excel file (recommended). **InterConnect technical support can assist with the generation of this file**
 
 **Table 1:** Data dictionary information to be documented for each study-specific variable
 
@@ -123,6 +123,12 @@ The data dictionary information required for each study variable is presented in
 
 # FOR CSV FILES ONLY - CREATING A TABLE AND UPLOADING DATA IN OPAL
 
+___
+
+**IMPORTANT NOTE** - this section is only applicable if you cannot convert your data to SPSS, SAS or Stata format
+
+___
+
 ## CREATING AN EMPTY TABLE USING A DATA DICTIONARY IN OPAL
 
 An empty table can be created from the data dictionary Excel file. Below are the steps:
@@ -139,7 +145,7 @@ An empty table can be created from the data dictionary Excel file. Below are the
 
 ## UPLOADING DATA TO YOUR NEW TABLE IN OPAL
 
-After creating the empty table, it needs to be populated with your data. Depending on whether you are using a CSV (Excel) file or SPSS file, the steps are slightly different.
+After creating the empty table, using the dictionary, it needs to be populated with your data.
 
 ### For a CSV file (can be created with Excel):
 
