@@ -88,6 +88,11 @@ In Opal, a project is the workspace for managing tables of data. Opal can suppor
 |8. Click on the "Next" button.|![4-5-3-08](https://cloud.githubusercontent.com/assets/8521654/19857894/53617f40-9f77-11e6-8624-adce2d164f2a.PNG)|
 |9. Click on the "Finish" button. The upload process is now complete!|![4-5-3-09](https://cloud.githubusercontent.com/assets/8521654/19857893/536030fe-9f77-11e6-92a2-77523711f6a3.PNG)|
 
+
+### The remaining sections are not relevant if you have uploaded your data in SAS, SPSS or Stata format!
+
+
+
 # FOR CSV FILES ONLY - PREPARE DATA DICTIONARY FILE
 
 ## OVERVIEW OF THE DATA DICTIONARY FILE
