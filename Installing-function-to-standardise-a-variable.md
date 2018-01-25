@@ -29,10 +29,9 @@ Then click the `+ Add Method` button.
 ![image](https://user-images.githubusercontent.com/8521654/35389958-9cd1b5ec-01d1-11e8-8c18-8127f8dd76fc.png)
 
 
-In a few moments the pop up will disappear and you will be taken back to the Administration/DataSHIELD page where you will see the dsBetaTest package amongst the other DataSHIELD packages.
+In the pop-up, enter `scale` as the Name, and `base::scale` as the Function, and click Save.
 
-![itsthere](https://cloud.githubusercontent.com/assets/3254542/24700937/a4b97b6a-19f0-11e7-9166-ea818ff8cc3b.JPG)
+![image](https://user-images.githubusercontent.com/8521654/35390503-9e740100-01d3-11e8-8273-151b6478a11a.png)
 
-
-You have now successfully completed installing the survival package into Opal!
+You have now successfully completed adding the function to Opal!
 
