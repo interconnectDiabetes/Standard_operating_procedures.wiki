@@ -21,12 +21,12 @@ InterConnect technical support will supply you with a list of users who will wri
 
 |||
 |---|---|
-|1. Go to the project page, _tables_ section and click on the table you created previously,|![5-1-2-1](https://cloud.githubusercontent.com/assets/8521654/19856391/24725dd6-9f71-11e6-8047-44736723d3ec.png)|
+|1. Go to the project page, _tables_ section and click on the table you created previously when uploading your data,|![5-1-2-1](https://cloud.githubusercontent.com/assets/8521654/19856391/24725dd6-9f71-11e6-8047-44736723d3ec.png)|
 |2. This should take you to the overview of the table,|![5-1-2-2](https://cloud.githubusercontent.com/assets/8521654/19856393/247428e6-9f71-11e6-9b9a-14f395c46c99.png)|
 |3. On the “Permissions” tab, click “Add Permission” and select “Add user permission…”, |![5-1-2-3](https://cloud.githubusercontent.com/assets/8521654/19856392/247386f2-9f71-11e6-8069-e1e280ffe204.png)|
 |4. In the name field, type the name of the first user,|![5-1-2-4](https://cloud.githubusercontent.com/assets/8521654/19856390/24724eae-9f71-11e6-80fb-d5b24e10bac4.png)|
 |5. Change the default* permission to “Edit dictionary and view summaries” and save.|![5-1-2-5](https://cloud.githubusercontent.com/assets/8521654/21964095/a5866248-db3d-11e6-8107-1905c87b226b.png)|
-|6. Repeat this process for each user on the raw data table, and then on the harmonised view you created above||
+|6. Repeat this process for each user on the raw data table, *and* then on the harmonised view you created above||
 
 *depending on the agreement with the study, a different permission may be required
 
