@@ -90,6 +90,8 @@ Exit R with
 
     quit()
 
+Then log into Opal and use the following steps:
+
 |||
 |---|---|
 |1. Go to the project page that you created previously,|![4-5-3-01](https://cloud.githubusercontent.com/assets/8521654/19857886/53348a6c-9f77-11e6-83c9-d4cfabd9a190.PNG)|
