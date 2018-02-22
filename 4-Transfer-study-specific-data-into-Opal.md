@@ -76,6 +76,20 @@ In Opal, a project is the workspace for managing tables of data. Opal can suppor
 
 ### This section is not relevant if your data are in CSV and separate data dictionary format - please see the next section
 
+Prequisite:
+
+Haven and tibble are R packages that need to be installed to import SAS and Stata files. This can be done within R by using the CRAN ```install``` command :
+
+    sudo R
+
+then within the R console:
+
+    install.packages(c('haven', 'tibble'), repos=c('http://cran.rstudio.com/', 'http://cran.obiba.org'), dependencies=TRUE)
+
+Exit R with 
+
+    quit()
+
 |||
 |---|---|
 |1. Go to the project page that you created previously,|![4-5-3-01](https://cloud.githubusercontent.com/assets/8521654/19857886/53348a6c-9f77-11e6-83c9-d4cfabd9a190.PNG)|
