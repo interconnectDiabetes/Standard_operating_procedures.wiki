@@ -12,8 +12,8 @@ Now a view of the data must be created, where the study-specific variables will 
 |---|---|
 |1. Go to the project page, _tables_ section,|![5-1-2-6](https://cloud.githubusercontent.com/assets/8521654/19856603/1a7e8056-9f72-11e6-91c9-63f9290e2d0d.png)|
 |2. Click the Add Table button and choose “Add view…”,|![image](https://cloud.githubusercontent.com/assets/8521654/22739615/3fcd9910-ee04-11e6-8d57-8eeecbe89ba3.png)|
-|3. In the name field, type a name for the view (you could append '_harm' to your previous table name), |![image](https://cloud.githubusercontent.com/assets/8521654/22739670/8438bd00-ee04-11e6-91d9-5a8f118ce8a5.png)|
-|4. Start typing the name of the data table you created in section 4. An autocomplete dropdown should appear and you can click on your table. Then click "Save" and the view will be created|![image](https://cloud.githubusercontent.com/assets/8521654/22739733/dc26ddbc-ee04-11e6-9d45-526701bde1e2.png)|
+|3. In the name field, type a name for the view (you could append '_harm' to your previous table name), |![image](https://user-images.githubusercontent.com/8521654/45159272-3bdd1200-b1de-11e8-884f-a5d3ba17db5a.png)|
+|4. Select the raw data table from the dropdown and click "Add". Then click "Save" and the view will be created|![image](https://user-images.githubusercontent.com/8521654/45159224-1f40da00-b1de-11e8-97d8-f16778d1e498.png)|
 
 ## Give Users Permissions to Edit Data Dictionary and View Summaries
 
