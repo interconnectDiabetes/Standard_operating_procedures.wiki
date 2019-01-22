@@ -38,15 +38,14 @@ Alternatively download [Oracle Java RPM package](http://www.oracle.com/technetwo
 
 ### INSTALLATION OF THE DATABASE
 
-One database server is required for Opal server to be able to operate. It is your choice to install MySQL or MongoDB. Due to the data schema used by Opal for storing data in the database, MongoDB is known to be better for large datasets.
+One database server is required for Opal server to be able to operate. It is your choice to install MySQL or MongoDB.
 
-##### MONGODB INSTALLATION [RECOMMENDED]
+##### MONGODB INSTALLATION
 
-MongoDB is the recommended database engine.
 See detailed [MongoDB Ubuntu Installation Guide](https://docs.mongodb.com/master/tutorial/install-mongodb-on-ubuntu/) that can be summarized as follows:
 
-    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
-    echo 'deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse' | sudo tee /etc/apt/sources.list.d/mongodb.list
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv E162F504A20CDF15827F718D4B7C549A058F8B6B
+    echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/4.1 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.2.list
     sudo apt-get update
     sudo apt-get install -y mongodb-org
 
@@ -81,8 +80,8 @@ Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Installation+Guide). -->
 
 Then run the following commands to register the OBiBa Debian packages repository where Opal and other tools are hosted, and to install Opal server:
 
-    wget -q -O - https://pkg.obiba.org/obiba.org.key | sudo apt-key add -
-    echo 'deb https://pkg.obiba.org stable/' | sudo tee /etc/apt/sources.list.d/obiba.list
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 379CE192D401AB61
+    echo 'deb https://dl.bintray.com/obiba/deb all main' | sudo tee /etc/apt/sources.list.d/obiba.list
     sudo apt-get update
     sudo apt-get install opal
 
