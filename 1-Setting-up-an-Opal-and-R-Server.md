@@ -23,7 +23,7 @@ The following software must be installed on your server before you install Opal.
 | Software| Suggested Version| Use| Installation/Configuration|
 | ------------- | ------------- | ------------- | ------------- |
 | Java Runtime Environment| JRE 8.x  | Java runtime environment - needed to run Opal |[JRE 8 Ubuntu Installation Guide]() |
-| MySQL| >= 5.5.x  | Databasemanagement system - stores data imported into Opal | [MySQL Database Configuration] (http://opaldoc.obiba.org/en/latest/web-user-guide/administration/databases.html#id1)|
+| MySQL| >= 5.5.x  | Databasemanagement system - stores data imported into Opal |[MySQL Database Configuration](http://opaldoc.obiba.org/en/latest/web-user-guide/administration/databases.html#id1)|
 | MongoDB| >= 2.6.x  |Databasemanagement system - stores data imported into Opal |[MongoDB Database](http://opaldoc.obiba.org/en/latest/web-user-guide/administration/databases.html#id3) |
 
 ### INSTALLATION OF JAVA
