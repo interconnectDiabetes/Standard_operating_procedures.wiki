@@ -70,7 +70,7 @@ Finalise the installation by following the recommended [MySQL server configurati
 ## INSTALLATION OF OPAL
 
 <!-- Latest Opal server installation recommendations are available online in the [Opal Installation
-Guide](https://wiki.obiba.org/display/OPALDOC/Opal+Installation+Guide). --> 
+Guide](http://opaldoc.obiba.org/en/latest/admin/installation.html#installation). --> 
 
 
 
@@ -118,7 +118,7 @@ The R server consists of several pieces of software:
 * ```Rserve``` is an R package that allows to start an R session from a distant connection,
 * ```R Server Admin``` is a Java-based application that allows to start and stop ```Rserve``` from a distant connection.
 
-The latest R server installation recommendations are available online in the [R Server Installation Guide](https://wiki.obiba.org/display/OPALDOC/R+Server+Installation+Guide).
+The latest R server installation recommendations are available online in the [R Server Installation Guide](http://opaldoc.obiba.org/en/latest/admin/rserver.html#r-server).
 
 ## SOFTWARE REQUIREMENTS
 
