@@ -23,8 +23,8 @@ The following software must be installed on your server before you install Opal.
 | Software| Suggested Version| Use| Installation/Configuration|
 | ------------- | ------------- | ------------- | ------------- |
 | Java Runtime Environment| JRE 8.x  | Java runtime environment - needed to run Opal |[JRE 8 Ubuntu Installation Guide]() |
-| MySQL| >= 5.5.x  | Databasemanagement system - stores data imported into Opal | [MySQL Database Configuration] (https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQL)|
-| MongoDB| >= 2.6.x  |Databasemanagement system - stores data imported into Opal |[MongoDB Database](https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MongoDB) |
+| MySQL| >= 5.5.x  | Databasemanagement system - stores data imported into Opal | [MySQL Database Configuration] (http://opaldoc.obiba.org/en/latest/web-user-guide/administration/databases.html#id1)|
+| MongoDB| >= 2.6.x  |Databasemanagement system - stores data imported into Opal |[MongoDB Database](http://opaldoc.obiba.org/en/latest/web-user-guide/administration/databases.html#id3) |
 
 ### INSTALLATION OF JAVA
 
@@ -54,7 +54,7 @@ Alternatively see [MongoDB RedHat/CentOS Installation Guide](http://docs.mongodb
 ___
 Opal requires two databases (that can be located in the same database server): one for the participant identifiers and one for their data.
 
-These do not have to be created in advance: you could just configure the databases in Opal at a later stage. However, **it is recommended the access to the databases is restricted**, although this process has a few more steps. See [MongoDB Database Creation](http://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MongoDB) or [MySQL Database Creation](http://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQLServerConfiguration) instructions for more details.
+These do not have to be created in advance: you could just configure the databases in Opal at a later stage. However, **it is recommended the access to the databases is restricted**, although this process has a few more steps. See [MongoDB Database Creation](http://opaldoc.obiba.org/en/latest/web-user-guide/administration/databases.html#id3) or [MySQL Database Creation](http://opaldoc.obiba.org/en/latest/web-user-guide/administration/databases.html#id1) instructions for more details.
 ___
 
 #### MYSQL INSTALLATION
@@ -65,7 +65,7 @@ MySQL database server can be installed using the following _apt_ command:
 
 Alternatively see [MySQL RPM Repository](http://dev.mysql.com/doc/mysql-repo-excerpt/5.6/en/linux-installation-yum-repo.html) instructions.
 
-Finalise the installation by following the recommended [MySQL server configuration](https://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MySQLServerConfiguration).
+Finalise the installation by following the recommended [MySQL server configuration](http://opaldoc.obiba.org/en/latest/web-user-guide/administration/databases.html#id1).
 
 ## INSTALLATION OF OPAL
 
