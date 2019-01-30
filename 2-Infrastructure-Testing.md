@@ -18,7 +18,7 @@ where ```<host>``` is the IP address or the host name where Opal is located on t
 
 ## CONFIGURING THE DATABASES
 
-Before proceeding, Opal has to be configured with two databases. If you installed MongoDB in the previous section, you had the choice of creating the databases later, or pre-configuring with client access control (more secure - see [MongoDB Database Creation](http://wiki.obiba.org/display/OPALDOC/Databases+Administration#DatabasesAdministration-MongoDB)). With MySQL you will have already created the databases.
+Before proceeding, Opal has to be configured with two databases. If you installed MongoDB in the previous section, you had the choice of creating the databases later, or pre-configuring with client access control (more secure - see [MongoDB Database Creation](http://opaldoc.obiba.org/en/latest/web-user-guide/administration/databases.html#id3)). With MySQL you will have already created the databases.
 
 If you have already created the databases, you will need to use these details (database name, username, password) to register your databases.
 
