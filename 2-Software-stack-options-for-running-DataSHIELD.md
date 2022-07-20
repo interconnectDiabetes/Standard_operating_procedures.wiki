@@ -1,21 +1,25 @@
+# Software stack options
+
 DataSHIELD requires a stack of software to run. These components are:
 
 A data warehouse application (Opal*) and associated database (MySQL or mongoDB) to host the data and orchestrate access
 An R analysis application (Rock) to host the R analysis sessions
 
-While these components can be installed via managed packages such as .deb and RPM, we do not recommend this approach. Institutional variations in software and hardware environments make it challenging to maintain these set ups. Instead, we recommend using one of two approaches that are built on Docker. Docker allows deployment of pre-configured software containers that can run in different environments in a consistent way and can be easily swapped out to help with upgrades. 
+While these components can be installed via managed packages such as `.deb` and `RPM`, we do not recommend this approach. Institutional variations in software and hardware environments make it challenging to set up and maintain these installations. Instead, we recommend using one of two approaches that are built on Docker. Docker allows deployment of pre-configured software containers hosting each application that can run in different environments in a consistent way and can be easily swapped out to help with upgrades. 
 
-As an open source software stack, there are several options available for deploying these components. 
+There are two options available for deploying these components via Docker. `docker-compose` can be used to orchestrate the relevant containers by specifying them in a `docker-compose.yml` file. The advantage of this is that it is a lightweight approach with flexibility to customise the configuration if required. The downside is that it requires some knowledge of how Docker works in order to amend and manage the configuration for upgrades and make sure that passwords etc are properly managed.
 
-*Note that another application, Armadillo, offers similar functionality. We have more experience with Opal.
+The second option is a highly customised arrangement of Docker containers hosting the required applications, designed to meet the needs of an institution that wishes to not only allow federated analysis, but also curate and catalogue their data. This platform, known as Coral, therefore has some components that are not needed for federated analysis. The advantages are that most of the Docker workings are hidden away, and upgrades should be easy. The disadvantages are that the components and their versions are fixed and newer versions are only provided in new versions of Coral.
 
-# HARDWARE REQUIREMENTS
-Although it is possible to install Opal, R and the database applications on different machines, this documentation assumes that these different software will be installed on the same host. As a consequence the hardware requirements must satisfy the combination of these three applications.
+*_Note that another application, Armadillo, offers similar functionality. We have more experience with Opal._
+
+# Hardware requirements
+Regardless of which option is chosen, the hardware required is as follows
 
 | Component  | Requirement |
 | ------------- | ------------- |
-| CPU  | Recent server-grade or high-end consumer-grade processor  |
+| CPU  | Recent server-grade or high-end consumer-grade processor. >1 processors if possible  |
 | Memory (RAM)  | 8GB required, >= 16GB recommended  |
 | Disk space| 10GB of free disk space required*|
 
-_* The required disk space varies in function of the number of participants (and variables) in the datasets. For most studies it is recommended to have 50GB unless this is prohibitively expensive._
+_* The required disk space varies in function of the number of participants (and variables) in the datasets. For most studies it is recommended to have 100GB unless this is prohibitively expensive._
