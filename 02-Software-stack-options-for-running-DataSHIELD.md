@@ -11,7 +11,7 @@ There are two options available for deploying these components via Docker. [dock
 
 The second option is a highly customised arrangement of Docker containers hosting the required applications, designed to meet the needs of an institution that wishes to not only allow federated analysis, but also curate and catalogue their data. This platform, known as [Coral](https://coral.inesctec.pt/deployment/), therefore has some components that are not needed for federated analysis. The advantages are that most of the Docker workings are hidden away, and upgrades should be easy. The disadvantages are that the components and their versions are fixed and newer versions are only provided in new versions of Coral.
 
-*_Note that another application, Armadillo, offers similar functionality to Opal. We have more experience with Opal._
+*_Note that another application, [Armadillo](https://github.com/molgenis/molgenis-service-armadillo), offers similar functionality to Opal. We have more experience with Opal._
 
 # Hardware requirements
 Regardless of which option is chosen, the hardware required is as follows
