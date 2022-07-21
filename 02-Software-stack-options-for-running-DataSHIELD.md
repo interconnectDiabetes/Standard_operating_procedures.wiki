@@ -25,4 +25,4 @@ Regardless of which option is chosen, the hardware required is as follows
 _* The required disk space varies in function of the number of participants (and variables) in the datasets. For most studies it is recommended to have 100GB unless this is prohibitively expensive._
 
 # Firewall requirements
-Each institution
+Each institution will have its own policy about firewall settings. Initially access will only be required for researchers based in Cambridge to perform the harmonisation and analysis. Therefore settings can be limited to permit access to a range of Cambridge IPs: `131.111.184.0/23` on a single port (443 or 8843 depending on the exact set up used). In the future, more users from other institutions may run these tasks. In that case the firewall will either need to be managed on a case by case basis, or it can be opened to the internet if your institution has suitable safeguards in place.
