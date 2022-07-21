@@ -86,10 +86,12 @@ MONGO_USER=root
 MONGO_PASSWORD=password
 MONGO_INITDB_ROOT_USERNAME=root
 MONGO_INITDB_ROOT_PASSWORD=password
-
 ```
 ## Can I change the passwords later?
 Technically this is possible but it is not easy.
 
 ## How are back ups made?
 You should back up the `opal` and `data` folders using you preferred method.
+
+## Will more Rock servers be needed?
+In the future it may be necessary to add more Rock servers to the `docker-compose.yml` file. These will provide different configurations of DataSHIELD R packages for analysis users.
