@@ -5,7 +5,7 @@
 
 |TECHNICAL SUPPORT|
 |----|
-|Please contact [InterConnectSupport@mrc-epid.cam.ac.uk](mailto:InterConnectSupport@mrc-epid.cam.ac.uk) if you have any queries relating to this guide, need further guidance, or would like to provide any feedback.|
+|Please contact [InterConnectSupport@mrc-epid.cam.ac.uk](mailto:InterConnectSupport@mrc-epid.cam.ac.uk) if you have any queries relating to this guide, need further guidance, or would like to provide any feedback. We also have a Slack channel, please get in touch to join|
 
 This wiki explains in detail the standard operating procedure for installing and configuring the software that are needed to conduct privacy enhancing federated analysis as part of InterConnect.
 
