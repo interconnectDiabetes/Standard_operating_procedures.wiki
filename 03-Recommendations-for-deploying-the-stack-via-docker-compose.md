@@ -99,5 +99,7 @@ You should back up the `opal` and `data` folders using you preferred method.
 Due to institutional variation, you should follow your own policy for updating the Operating System.
 If the `docker-compose.yml` file specifies the `:latest` tag then running `sudo docker pull -a` will update the images to the latest version. To have more control over the images used, a specific version tag can be specified (e.g. `:v1.3.2`) and changed when required.
 
+We will contact you via email or Slack when containers need to be updated.
+
 ## Will more Rock servers be needed?
 In the future it may be necessary to add more Rock servers to the `docker-compose.yml` file. These will provide different configurations of DataSHIELD R packages for analysis users (called 'profiles'). More information can be found [here](https://opaldoc.obiba.org/en/dev/cookbook/r-datashield/r-profiles.html)
