@@ -2,16 +2,16 @@
 
 DataSHIELD requires a stack of software to run. These components are:
 
-A data warehouse application (Opal*) and associated database (MySQL or mongoDB) to host the data and orchestrate access
-An R analysis application (Rock) to host the R analysis sessions
+A data warehouse application ([Opal](https://opaldoc.obiba.org/en/dev/index.html)*) and associated database (MySQL or mongoDB) to host the data and orchestrate access
+An R analysis application ([Rock](https://rockdoc.obiba.org/en/latest/index.html)) to host the R analysis sessions
 
 While these components can be installed via managed packages such as `.deb` and `RPM`, we do not recommend this approach. Institutional variations in software and hardware environments make it challenging to set up and maintain these installations. Instead, we recommend using one of two approaches that are built on Docker. Docker allows deployment of pre-configured software containers hosting each application that can run in different environments in a consistent way and can be easily swapped out to help with upgrades. 
 
-There are two options available for deploying these components via Docker. `docker-compose` can be used to orchestrate the relevant containers by specifying them in a `docker-compose.yml` file. The advantage of this is that it is a lightweight approach with flexibility to customise the configuration if required. The downside is that it requires some knowledge of how Docker works in order to amend and manage the configuration for upgrades and make sure that passwords etc are properly managed.
+There are two options available for deploying these components via Docker. [docker-compose](https://docs.docker.com/compose/) can be used to orchestrate the relevant containers by specifying them in a `docker-compose.yml` file. The advantage of this is that it is a lightweight approach with flexibility to customise the configuration if required. The downside is that it requires some knowledge of how Docker works in order to amend and manage the configuration for upgrades and make sure that passwords etc are properly managed.
 
-The second option is a highly customised arrangement of Docker containers hosting the required applications, designed to meet the needs of an institution that wishes to not only allow federated analysis, but also curate and catalogue their data. This platform, known as Coral, therefore has some components that are not needed for federated analysis. The advantages are that most of the Docker workings are hidden away, and upgrades should be easy. The disadvantages are that the components and their versions are fixed and newer versions are only provided in new versions of Coral.
+The second option is a highly customised arrangement of Docker containers hosting the required applications, designed to meet the needs of an institution that wishes to not only allow federated analysis, but also curate and catalogue their data. This platform, known as [Coral](https://coral.inesctec.pt/deployment/), therefore has some components that are not needed for federated analysis. The advantages are that most of the Docker workings are hidden away, and upgrades should be easy. The disadvantages are that the components and their versions are fixed and newer versions are only provided in new versions of Coral.
 
-*_Note that another application, Armadillo, offers similar functionality. We have more experience with Opal._
+*_Note that another application, Armadillo, offers similar functionality to Opal. We have more experience with Opal._
 
 # Hardware requirements
 Regardless of which option is chosen, the hardware required is as follows
