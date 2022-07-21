@@ -1,48 +1,99 @@
-The reference guide for [deploying the stack via docker-compose](https://opaldoc.obiba.org/en/dev/admin/installation.html#docker-image-installation) contains the bare minimum suitable for local sandboxing and experimentation. We suggest some additions to this for a longer term deployment. An example `docker-compose.yml` file with our recommendations is found at the end of this section
+The reference guide for [deploying the stack via docker-compose](https://opaldoc.obiba.org/en/dev/admin/installation.html#docker-image-installation) contains the bare minimum suitable for local sandboxing and experimentation. We suggest some additions to this for a longer term deployment. An example `docker-compose.yml` file with our recommendations is as follows:
+````
+version: '3'
+services:
+  opal:
+    image: obiba/opal:latest
+    ports:
+      - "8843:8443"
+      - "8880:8080"
+    links:
+      - rock1
+      - mongo
+    environment:
+      - JAVA_OPTS=-Xms1G -Xmx8G -XX:+UseG1GC
+      - OPAL_ADMINISTRATOR_PASSWORD=${OPAL_ADMINISTRATOR_PASSWORD}
+      - MONGO_HOST=mongo
+      - MONGO_PORT=27017
+      - ROCK_HOSTS=rock1:8085
+      - MONGO_USER=${MONGO_USER}
+      - MONGO_PASSWORD=${MONGO_PASSWORD}
+      - ROCK_ADMINISTRATOR_USER=${ROCK_ADMINISTRATOR_USER}
+      - ROCK_ADMINISTRATOR_PASSWORD=${ROCK_ADMINISTRATOR_PASSWORD}
+    volumes:
+      - /project folder/opal:/srv
+  mongo:
+    image: mongo
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=${MONGO_INITDB_ROOT_USERNAME}
+      - MONGO_INITDB_ROOT_PASSWORD=${MONGO_INITDB_ROOT_PASSWORD}
+    volumes:
+      - /project folder/data:/data/db    
+  rock1:
+    image: tombisho/surv-synth-med:latest
+    environment:
+      - ROCK_ID=default-1
+      - ROCK_CLUSTER=default
+      - ROCK_ADMINISTRATOR_NAME=${ROCK_ADMINISTRATOR_NAME}
+      - ROCK_ADMINISTRATOR_PASSWORD=${ROCK_ADMINISTRATOR_PASSWORD}
+````
+## What does the directory structure look like?
+The exact location of the files is up to you, but the structure of the folder could look like this:
 
-## Who can run Docker?
+```
+project
+│   docker-compose.yml   
+│   .env
+│ 
+└───opal
+│   │
+│   └───work
+│   └───fs
+│   └───...
+│   
+└───data
+    │   database files
+    │   ...
+```
+
+
+## Who should be able to run Docker?
 The use of the `docker` and `docker-compose` command should be restricted to users with `sudo` rights. This should be the default when installing Docker and we recommend not changing this.
 
-## mongoDB or MySQL?
+## Which database, mongoDB or MySQL?
 While MySQL is more familiar to many, we recommend mongoDB as it is simpler to set up
 
-## Passwords in a protected .env file
+## Where do passwords go?
 Passwords can be removed from the `docker-compose.yml` file and secured in a separate file called `.env`. This file should only be accessible by appropriate users. For example, set the owner to `root` and the permissions to `400`:
-
-````
+```
 sudo chown root .env
 sudo chmod 400 .env
-````
+```
+Example `.env` file:
+```
+ROCK_ADMINISTRATOR_PASSWORD=password
+ROCK_ADMINISTRATOR_NAME=administrator
+ROCK_ADMINISTRATOR_USER=administrator
+MYSQL_ROOT_PASSWORD=password
+MYSQL_USER=opal
+MYSQL_PASSWORD=password
+OPAL_ADMINISTRATOR_PASSWORD=password
+MYSQL_DATABASE=opal
+MYSQLDATA_USER=opal
+MYSQLDATA_PASSWORD=password
+MONGO_USER=root
+MONGO_PASSWORD=password
+MONGO_INITDB_ROOT_USERNAME=root
+MONGO_INITDB_ROOT_PASSWORD=password
 
-## AUTHENTICATION SERVER SETTINGS
+```
+## Can I change the passwords later?
+Technically this is possible but it is not easy.
 
-Opal users can be managed centrally from an InterConnect server, although permissions for these users are set locally for each Opal instance. In this section we will edit the Opal configuration file to connect to the authentication server.
+## How are back ups made?
+You should back up the `opal` and `data` folders using you preferred method.
 
-1. Edit the Opal config file:
 
-   ```sudo vim /etc/opal/opal-config.properties```
-
-2. In the appropriate section, set the following values:
-
-   ```##
-   # Obiba Authentication Realm for single sign-on support
-   ##
-   
-   # Agate server URL
-   org.obiba.realm.url=https://studies.interconnect-diabetes.eu/authenticate
-   
-   # Opal server identification
-   org.obiba.realm.service.name=opal
-   org.obiba.realm.service.key=opal
-   ```
-
-3. Restart Opal:
-
-   ```
-   sudo service opal restart
-   ```
-
-## HTTPS SETTINGS
 
 ### INTRODUCTION
 
