@@ -23,3 +23,6 @@ Regardless of which option is chosen, the hardware required is as follows
 | Disk space| 10GB of free disk space required*|
 
 _* The required disk space varies in function of the number of participants (and variables) in the datasets. For most studies it is recommended to have 100GB unless this is prohibitively expensive._
+
+# Firewall requirements
+Each institution
