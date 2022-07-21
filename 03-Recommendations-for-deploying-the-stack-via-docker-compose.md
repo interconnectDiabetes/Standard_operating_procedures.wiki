@@ -37,6 +37,8 @@ services:
       - ROCK_ADMINISTRATOR_NAME=${ROCK_ADMINISTRATOR_NAME}
       - ROCK_ADMINISTRATOR_PASSWORD=${ROCK_ADMINISTRATOR_PASSWORD}
 ````
+The deployment can then be started with this command:
+`sudo docker-compose up -d`
 
 ## Should I use an SSL certificate?
 We also recommend the use of an SSL certificate to fully protect access to your server. While it is possible to set up the certificate in Opal, it is easier to use a [reverse proxy](https://opaldoc.obiba.org/en/dev/admin/configuration.html#reverse-proxy-configuration). Note that these instructions use port `8443` which is Opal's default port: when using Docker the default is `8843`. Again, due to institutional variation we can't describe exactly how you do this, for example you may wish to use NGINX rather than Apache.
@@ -93,5 +95,9 @@ Technically this is possible but it is not easy.
 ## How are back ups made?
 You should back up the `opal` and `data` folders using you preferred method.
 
+## How are updates performed?
+Due to institutional variation, you should follow your own policy for updating the Operating System.
+If the `docker-compose.yml` file specifies the `:latest` tag then running `sudo docker pull -a` will update the images to the latest version. To have more control over the images used, a specific version tag can be specified (e.g. `:v1.3.2`) and changed when required.
+
 ## Will more Rock servers be needed?
-In the future it may be necessary to add more Rock servers to the `docker-compose.yml` file. These will provide different configurations of DataSHIELD R packages for analysis users.
+In the future it may be necessary to add more Rock servers to the `docker-compose.yml` file. These will provide different configurations of DataSHIELD R packages for analysis users (called 'profiles'). More information can be found [here](https://opaldoc.obiba.org/en/dev/cookbook/r-datashield/r-profiles.html)
