@@ -4,4 +4,8 @@ DataSHIELD provides a novel solution that can circumvent some of these challenge
 
 More information about DataSHIELD can be found [here](https://www.mrc-epid.cam.ac.uk/wp-content/uploads/2020/12/Overview-of-analysis-using-DataSHIELD-v1_0.pdf).
 
-To enable federated analysis to happen using DataSHIELD, each participating group needs to load the data required for analysis to a server running DataSHIELD. The data then need to be harmonised to common scales and measures, a simple example being that weights should be converted to kg. A user wishing to run an analysis is then provided with an account and permissions to run the code. They can then run the analysis across all the participating groups and build an overall result.
+To enable federated analysis to happen using DataSHIELD, the following steps are needed:
+1. Each participating group needs to load the data required for analysis to a server running DataSHIELD.
+2. The data then need to be harmonised to common scales and measures, a simple example being that weights should be converted to kg.
+3. A user wishing to run an analysis is then provided with an account and permissions to run the code.
+4. The user can then run the analysis across all the participating groups and build an overall result.
