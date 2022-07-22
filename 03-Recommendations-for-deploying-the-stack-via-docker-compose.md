@@ -95,7 +95,7 @@ MONGO_INITDB_ROOT_PASSWORD=password
 Technically this is possible but it is not easy.
 
 ## How are back ups made?
-You should back up the `opal` and `data` folders using you preferred method.
+You should back up the `opal` and `data` folders using your preferred method.
 
 ## How are updates performed?
 Due to institutional variation, you should follow your own policy for updating the Operating System.
