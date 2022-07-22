@@ -43,7 +43,7 @@ The deployment can then be started with this command:
 `sudo docker-compose up -d`
 
 ## Should I use an SSL certificate?
-We also recommend the use of an SSL certificate to fully protect access to your server. While it is possible to set up the certificate in Opal, it is easier to use a [reverse proxy](https://opaldoc.obiba.org/en/dev/admin/configuration.html#reverse-proxy-configuration). Note that these instructions use port `8443` which is Opal's default port: when using Docker the default is `8843`. Again, due to institutional variation we can't describe exactly how you do this, for example you may wish to use NGINX rather than Apache.
+We recommend the use of an SSL certificate to fully protect access to your server. While it is possible to set up the certificate in Opal, it is easier to use a [reverse proxy](https://opaldoc.obiba.org/en/dev/admin/configuration.html#reverse-proxy-configuration). Note that these instructions use port `8443` which is Opal's default port: when using Docker the default is `8843`. Again, due to institutional variation we can't describe exactly how you do this, for example you may wish to use NGINX rather than Apache.
 
 ## What does the directory structure look like?
 The exact location of the files is up to you, but the structure of the folder could look like this:
