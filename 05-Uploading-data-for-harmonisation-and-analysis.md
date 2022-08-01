@@ -57,7 +57,7 @@ It is recommended that you perform the following checks to avoid problems later 
 
 # Create new project
 
-In Opal, a project is the workspace for managing tables of data. Opal can support several projects and each project can have many tables. It is required to create a project before importing data into Opal.
+In Opal, a project is the workspace for managing tables of data. Opal can support several projects and each project can have many tables. If you have not already created a project, is required to create one before importing data into Opal.
 
 1. Go to the "Projects" page.
 2. Add a Project by clicking on the "Add Project" button. Then, in the "Add Project" popup window,
