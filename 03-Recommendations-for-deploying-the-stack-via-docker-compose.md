@@ -96,7 +96,7 @@ Technically this is possible but it is not easy. Therefore we recommend that you
 
 ## Can passwords be held in docker secrets?
 
-To use docker secrets with docker compose there are 2 options. The first of these is to store the secret in a file, and reference the file in your `docker-compose.yml` file. This is no more secure than the `.env` file method. The second method requires docker to be run in swarm mode which adds complexity.
+To use docker secrets with docker compose there are 2 options. The first of these is to store the secrets (i.e. passwords) in files, and reference the file in your `docker-compose.yml` file. This is no more secure than the `.env` file method. The second method requires docker to be run in swarm mode and then requires some complexity around reading in the file from `/run/secrets` to move the secret to an environment variable. See [here](https://medium.com/@adrian.gheorghe.dev/using-docker-secrets-in-your-environment-variables-7a0609659aab) for details.
 
 ## How are back ups made?
 You should back up the `opal` and `data` folders using your preferred method.
