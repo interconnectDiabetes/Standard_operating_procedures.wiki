@@ -92,7 +92,7 @@ MONGO_INITDB_ROOT_USERNAME=root
 MONGO_INITDB_ROOT_PASSWORD=password
 ```
 ## Can I change the passwords later?
-Technically this is possible but it is not easy.
+Technically this is possible but it is not easy. Therefore we recommend that you start with strong passwords that you keep indefinitely.
 
 ## How are back ups made?
 You should back up the `opal` and `data` folders using your preferred method.
