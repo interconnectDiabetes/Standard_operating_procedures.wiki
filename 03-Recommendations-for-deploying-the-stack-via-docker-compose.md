@@ -94,6 +94,10 @@ MONGO_INITDB_ROOT_PASSWORD=password
 ## Can I change the passwords later?
 Technically this is possible but it is not easy. Therefore we recommend that you start with strong passwords that you keep indefinitely.
 
+## Can passwords be held in docker secrets?
+
+To use docker secrets with docker compose there are 2 options. The first of these is to store the secret in a file, and reference the file in your `docker-compose.yml` file. This is no more secure than the `.env` file method. The second method requires docker to be run in swarm mode which adds complexity.
+
 ## How are back ups made?
 You should back up the `opal` and `data` folders using your preferred method.
 
