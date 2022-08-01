@@ -1,6 +1,6 @@
 ## Introduction to Coral
 
-Detailed instructions for downloading and configuring Coral can be found [here](https://coral.inesctec.pt/deployment/). Note that Coral includes the whole suite of OBiBa applications for data curation and authentication, but for the purposes of InterConnect we only use Opal and its associated components:
+Coral has been developed by our colleagues at INESC TEC. Detailed instructions for downloading and configuring Coral can be found [here](https://coral.inesctec.pt/deployment/). Note that Coral includes the whole suite of OBiBa applications for data curation and authentication, but for the purposes of InterConnect we only use Opal and its associated components:
 
 ![Coral](https://user-images.githubusercontent.com/8521654/180216899-0482f801-c52b-4a6f-ba9b-7ff33f1d7efc.png)
 
