@@ -91,11 +91,12 @@ Log into Opal and use the following steps:
 
 See the [Appendix](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/09-Appendix---uploading-data-in-CSV-format)
 
-This section describes the steps that are necessary to implement harmonisation algorithms on the raw data to produce a harmonised dataset. This is the dataset that will be used for the federated analysis.
-
 # Harmonisation
 
-Harmonisation requires the consortium agree on algorithms that, when applied to each dataset, will result in a common set of variables across all studies in the consortium. These algorithms are then coded in JavaScript on the server. Since writing the code in JavaScript is specialist knowledge, this can initially be done by the InterConnect team. To do this they will need a username that has sufficient permissions to set up the algorithms without being able to see the individual level data (higher privileges would allow individual data to be seen).
+Harmonisation requires the consortium agree on algorithms that, when applied to each dataset, will result in a common set of variables across all studies in the consortium. These algorithms are then coded in JavaScript on the server. Since writing the code in JavaScript is specialist knowledge, this can initially be done by the InterConnect team. To do this they will need a username that has sufficient permissions to set up the algorithms without being able to see the individual level data (higher privileges would allow individual data to be seen). In Opal terminology, the raw data are held in the table (created in the steps above) and the harmonised data are held in a view (created in the steps below). To complete harmonisation, we need permissions to work with the raw data (table) and harmonised data (view).
+
+![harmonisation](https://user-images.githubusercontent.com/8521654/182142631-260039d6-ec8f-441f-9ec2-d7f66c05847c.png)
+
 
 ## Create view to hold the harmonised data
 
