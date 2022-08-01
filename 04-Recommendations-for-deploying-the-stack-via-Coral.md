@@ -1,4 +1,10 @@
-Detailed instructions for downloading and configuring Coral can be found [here](https://coral.inesctec.pt/deployment/)
+## Introduction to Coral
+
+Detailed instructions for downloading and configuring Coral can be found [here](https://coral.inesctec.pt/deployment/). Note that Coral includes the whole suite of OBiBa applications for data curation and authentication, but for the purposes of InterConnect we only use Opal and its associated components:
+
+![Coral](https://user-images.githubusercontent.com/8521654/180216899-0482f801-c52b-4a6f-ba9b-7ff33f1d7efc.png)
+
+
 
 ## Should I use an SSL certificate?
 We recommend the use of an SSL certificate to fully protect access to your server. There are detailed instructions on how to set this up if you already have a certificate, and an option to generate one using Let's Encrypt if you don't, found in the Coral installation instructions. Note that to generate a certificate using Let's Encrypt you need to have a hostname and domain for your server (i.e. not just an IP address).
