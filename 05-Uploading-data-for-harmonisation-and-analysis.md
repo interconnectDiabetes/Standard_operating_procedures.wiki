@@ -10,7 +10,7 @@ The following steps will be explained:
 4. Creating an empty table in the project by uploading the data dictionary
 5. Populating the empty table by uploading and importing the data file
 
-Note that for data that is available in the SPSS, SAS or Stata formats, the dictionary and data can be contained in a single file. This reduces the amount of work that needs to be done and is recommended if possible.
+Note that for data that is available in the SPSS, SAS or Stata formats, the dictionary and data can be contained in a single file. This reduces the amount of work that needs to be done. **Therefore we strongly recommend that you don't use the CSV format**
 
 # Prepare data file
 
@@ -84,3 +84,7 @@ Log into Opal and use the following steps:
 |7. Tick the checkbox to the left of your table and click on the "Next" button.|![4-5-3-07](https://cloud.githubusercontent.com/assets/8521654/19857887/534edbce-9f77-11e6-828f-2f61f97141fc.PNG)|
 |8. Click on the "Next" button.|![4-5-3-08](https://cloud.githubusercontent.com/assets/8521654/19857894/53617f40-9f77-11e6-8624-adce2d164f2a.PNG)|
 |9. Click on the "Finish" button. The upload process is now complete!|![4-5-3-09](https://cloud.githubusercontent.com/assets/8521654/19857893/536030fe-9f77-11e6-92a2-77523711f6a3.PNG)|
+
+# Uploading data in to Opal - CSV
+
+See the Appendix - 
