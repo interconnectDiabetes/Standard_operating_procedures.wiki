@@ -1,4 +1,4 @@
-[Appendix on CSV data](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/09-Appendix---uploading-data-in-CSV-format)# Overview
+# Overview
 
 This section will explain how to prepare data that will be uploaded to Opal.
 
@@ -9,8 +9,13 @@ The following steps will be explained:
 3. Creating a project in Opal
 4. Creating an empty table in the project by uploading the data dictionary
 5. Populating the empty table by uploading and importing the data file
+6. Creating a view of the data for harmonisation
+7. Setting permissions for harmonisation and analysis
 
 Note that for data that is available in the SPSS, SAS or Stata formats, the dictionary and data can be contained in a single file. This reduces the amount of work that needs to be done. **Therefore we strongly recommend that you don't use the CSV format**
+
+
+
 
 # Prepare data file
 
@@ -88,3 +93,44 @@ Log into Opal and use the following steps:
 # Uploading data in to Opal - CSV
 
 See the [Appendix](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/09-Appendix---uploading-data-in-CSV-format)
+
+This section describes the steps that are necessary to implement harmonisation algorithms on the raw data to produce a harmonised dataset. This is the dataset that will be used for the federated analysis.
+
+# Harmonisation
+
+Harmonisation requires the consortium agree on algorithms that, when applied to each dataset, will result in a common set of variables across all studies in the consortium. These algorithms are then coded in JavaScript on the server. Since writing the code in JavaScript is specialist knowledge, this can initially be done by the InterConnect team. To do this they will need a username that has sufficient permissions to set up the algorithms without being able to see the individual level data (higher privileges would allow individual data to be seen).
+
+## Create view to hold the harmonised data
+
+Now a view of the data must be created, where the study-specific variables will be transformed into the harmonised variables (without compromising the individual level data). Permission to edit the dictionary and view the summaries is given to harmonisation users, and permission to view summaries is given to DataSHIELD users. Note that some users may be both harmonisation and DataSHIELD users.
+
+|||
+|---|---|
+|1. Go to the project page, _tables_ section,|![5-1-2-6](https://cloud.githubusercontent.com/assets/8521654/19856603/1a7e8056-9f72-11e6-91c9-63f9290e2d0d.png)|
+|2. Click the Add Table button and choose “Add view…”,|![image](https://cloud.githubusercontent.com/assets/8521654/22739615/3fcd9910-ee04-11e6-8d57-8eeecbe89ba3.png)|
+|3. In the name field, type a name for the view (you could append '_harm' to your previous table name), |![image](https://user-images.githubusercontent.com/8521654/45159272-3bdd1200-b1de-11e8-884f-a5d3ba17db5a.png)|
+|4. Select the raw data table from the dropdown and click "Add". Then click "Save" and the view will be created|![image](https://user-images.githubusercontent.com/8521654/45159224-1f40da00-b1de-11e8-97d8-f16778d1e498.png)|
+
+## Give Users Permissions to Edit Data Dictionary and View Summaries
+
+In this section you set the permissions of users who will write the harmonisation code. The users must be able to edit the data dictionary **and** view summaries both for the raw data table, and the harmonised view created above:
+
+|||
+|---|---|
+|1. Go to the project page, _tables_ section and click on the table you created previously when uploading your data,|![5-1-2-1](https://cloud.githubusercontent.com/assets/8521654/19856391/24725dd6-9f71-11e6-8047-44736723d3ec.png)|
+|2. This should take you to the overview of the table,|![5-1-2-2](https://cloud.githubusercontent.com/assets/8521654/19856393/247428e6-9f71-11e6-9b9a-14f395c46c99.png)|
+|3. On the “Permissions” tab, click “Add Permission” and select “Add user permission…”, |![5-1-2-3](https://cloud.githubusercontent.com/assets/8521654/19856392/247386f2-9f71-11e6-8069-e1e280ffe204.png)|
+|4. In the name field, type the name of the first user,|![5-1-2-4](https://cloud.githubusercontent.com/assets/8521654/19856390/24724eae-9f71-11e6-80fb-d5b24e10bac4.png)|
+|5. Change the default* permission to “Edit dictionary and view summaries” and save. **IMPORTANT** Please repeat this process for each user on the raw data table, *and* then on the harmonised view you created above|![5-1-2-5](https://cloud.githubusercontent.com/assets/8521654/21964095/a5866248-db3d-11e6-8107-1905c87b226b.png)||
+
+*depending on the agreement with the study, a different permission may be required
+
+## Set analysis permissions on harmonised data
+
+In this section we set permissions for the usernames that will need to run analyses on the data. These DataSHIELD users will need to be given permission to connect via DataSHIELD:
+
+1. Go to the “Administration” page, and click on “DataSHIELD” section,
+2. Click “Add Permission”, and select “Add user permission”,
+3. Type the name of a user in the name box,
+4. Leave the default selection of “Use” and save.
+5. Repeat for other users as required
