@@ -1,4 +1,4 @@
-# Overview
+[Appendix on CSV data](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/09-Appendix---uploading-data-in-CSV-format)# Overview
 
 This section will explain how to prepare data that will be uploaded to Opal.
 
@@ -87,4 +87,4 @@ Log into Opal and use the following steps:
 
 # Uploading data in to Opal - CSV
 
-See the Appendix - 
+See the [Appendix](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/09-Appendix---uploading-data-in-CSV-format)
