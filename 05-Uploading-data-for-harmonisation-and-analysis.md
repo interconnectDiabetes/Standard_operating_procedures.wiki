@@ -14,9 +14,6 @@ The following steps will be explained:
 
 Note that for data that is available in the SPSS, SAS or Stata formats, the dictionary and data can be contained in a single file. This reduces the amount of work that needs to be done. **Therefore we strongly recommend that you don't use the CSV format**
 
-
-
-
 # Prepare data file
 
 ## Study specific variables
