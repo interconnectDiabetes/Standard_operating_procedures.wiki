@@ -111,4 +111,4 @@ If the `docker-compose.yml` file specifies the `:latest` tag then running `sudo 
 We will contact you via email or Slack when containers need to be updated.
 
 ## Will more Rock servers be needed?
-In the future it may be necessary to add more Rock servers to the `docker-compose.yml` file. These will provide different configurations of DataSHIELD R packages for analysis users (called 'profiles'). More information can be found [here](https://opaldoc.obiba.org/en/dev/cookbook/r-datashield/r-profiles.html)
+In the future it may be necessary to add more Rock servers to the `docker-compose.yml` file. These will provide different configurations of DataSHIELD R packages for analysis users (called 'profiles'), split hardware resources between users and add more hardware resources to meet user needs. More information can be found [here](https://opaldoc.obiba.org/en/dev/cookbook/r-datashield/r-profiles.html)
