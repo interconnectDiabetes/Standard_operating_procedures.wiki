@@ -69,7 +69,7 @@ The use of the `docker` and `docker-compose` command should be restricted to use
 While MySQL is more familiar to many, we recommend mongoDB as it is simpler to set up
 
 ## Where do passwords go?
-Passwords can be removed from the `docker-compose.yml` file and secured in a separate file called `.env`. This file should only be accessible by appropriate users. For example, set the owner to `root` and the permissions to `400`:
+Passwords should be removed from the `docker-compose.yml` file and secured in a separate file called `.env`. This file should only be accessible by appropriate users. For example, set the owner to `root` and the permissions to `400`:
 ```
 sudo chown root .env
 sudo chmod 400 .env
@@ -94,9 +94,12 @@ MONGO_INITDB_ROOT_PASSWORD=password
 ## Can I change the passwords later?
 Technically this is possible but it is not easy. Therefore we recommend that you start with strong passwords that you keep indefinitely.
 
+## Are the passwords secure?
+There may be concerns that passwords are held in plain text. The database containers (MySQL, mongoDB) cannot be accessed from outside docker, so a user would need to be root anyway to access them. Opal can be accessed, so the best precaution is to store the password in a separate file and change the permissions on the file to require root access. See the question below about docker secrets.
+
 ## Can passwords be held in docker secrets?
 
-To use docker secrets with docker compose there are 2 options. The first of these is to store the secrets (i.e. passwords) in files, and reference the file in your `docker-compose.yml` file. This is no more secure than the `.env` file method. The second method requires docker to be run in swarm mode and then requires some complexity around reading in the file from `/run/secrets` to move the secret to an environment variable. See [here](https://medium.com/@adrian.gheorghe.dev/using-docker-secrets-in-your-environment-variables-7a0609659aab) for details.
+To use docker secrets with docker compose there are 2 options. The first of these is to store the secrets (i.e. passwords) in files, and reference the file in your `docker-compose.yml` file. This is no more secure than the `.env` file method and requires you to manage multiple files instead of one. The second method requires docker to be run in swarm mode and then requires some complexity around reading in the file from `/run/secrets` to move the secret to an environment variable. See [here](https://medium.com/@adrian.gheorghe.dev/using-docker-secrets-in-your-environment-variables-7a0609659aab) for details.
 
 ## How are back ups made?
 You should back up the `opal` and `data` folders using your preferred method.
