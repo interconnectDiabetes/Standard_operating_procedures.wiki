@@ -63,7 +63,7 @@ project
     │   ...
 ```
 ## Who should be able to run Docker?
-The use of the `docker` and `docker-compose` command should be restricted to users with `sudo` rights. This should be the default when installing Docker and we recommend not changing this. If a user is able to run `docker` or `docker-compose` commands they will be able to completely access the containers and their data.
+The use of the `docker` and `docker-compose` command **must** be restricted to users with `sudo` rights. This should be the default when installing Docker and we recommend not changing this. If a user is able to run `docker` or `docker-compose` commands they will be able to completely access the containers and their data.
 
 ## Which database, mongoDB or MySQL?
 While MySQL is more familiar to many, we recommend mongoDB as it is simpler to set up
