@@ -117,8 +117,8 @@ It is necessary to create log in accounts for other users so that they can have 
 |---|---|
 |1. Go to the administration page, _Users & Groups_ section and click on the table you created previously when uploading your data,|![image](https://user-images.githubusercontent.com/8521654/183374087-7db0d04e-6753-4b52-987c-819117377708.png)|
 |2. Click _Add user_ and then choose _Add user with password..._|![image](https://user-images.githubusercontent.com/8521654/183374421-5bea8b1e-55de-46ed-8095-66584129021f.png)|
-|3. Enter a user name and password (group not required) |![image](https://user-images.githubusercontent.com/8521654/183374613-87de3001-c794-4a7b-949a-8d94e3f2e411.png))|
-|4. Click _Save_ and repeat for other users|![image](https://user-images.githubusercontent.com/8521654/183374747-9d693bc6-6c85-443a-9d4a-a3cabfd5c58b.png))||
+|3. Enter a user name and password (group not required) |![image](https://user-images.githubusercontent.com/8521654/183374613-87de3001-c794-4a7b-949a-8d94e3f2e411.png)|
+|4. Click _Save_ and repeat for other users|![image](https://user-images.githubusercontent.com/8521654/183374747-9d693bc6-6c85-443a-9d4a-a3cabfd5c58b.png)||
 
 ## Give Users Permissions to create harmonised views
 
