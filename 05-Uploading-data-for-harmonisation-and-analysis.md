@@ -107,7 +107,29 @@ Now a view of the data must be created, where the study-specific variables will 
 |1. Go to the project page, _tables_ section,|![5-1-2-6](https://cloud.githubusercontent.com/assets/8521654/19856603/1a7e8056-9f72-11e6-91c9-63f9290e2d0d.png)|
 |2. Click the Add Table button and choose “Add view…”,|![image](https://cloud.githubusercontent.com/assets/8521654/22739615/3fcd9910-ee04-11e6-8d57-8eeecbe89ba3.png)|
 |3. In the name field, type a name for the view (you could append '_harm' to your previous table name), |![image](https://user-images.githubusercontent.com/8521654/45159272-3bdd1200-b1de-11e8-884f-a5d3ba17db5a.png)|
-|4. Select the raw data table from the dropdown and click "Add". Then click "Save" and the view will be created|![image](https://user-images.githubusercontent.com/8521654/45159224-1f40da00-b1de-11e8-97d8-f16778d1e498.png)|
+|4. Select the raw data table from the dropdown and click "Add". Then click "Save" and the view will be created|![image](https://user-images.githubusercontent.com/8521654/45159224-1f40da00-b1de-11e8-97d8-f16778d1e498.png)||
+
+## Creating users
+
+It is necessary to create log in accounts for other users so that they can have access to summary data and perform analyses.
+
+|||
+|---|---|
+|1. Go to the administration page, _Users & Groups_ section and click on the table you created previously when uploading your data,|![image](https://user-images.githubusercontent.com/8521654/183374087-7db0d04e-6753-4b52-987c-819117377708.png)|
+|2. Click _Add user_ and then choose _Add user with password..._|![image](https://user-images.githubusercontent.com/8521654/183374421-5bea8b1e-55de-46ed-8095-66584129021f.png)|
+|3. Enter a user name and password (group not required) |![image](https://user-images.githubusercontent.com/8521654/183374613-87de3001-c794-4a7b-949a-8d94e3f2e411.png))|
+|4. Click _Save_ and repeat for other users|![image](https://user-images.githubusercontent.com/8521654/183374747-9d693bc6-6c85-443a-9d4a-a3cabfd5c58b.png))||
+
+## Give Users Permissions to create harmonised views
+
+In this section you set the permissions of users so that they can create a harmonised view of the raw data:
+
+|||
+|---|---|
+|1. Go to the project page, _tables_ section|![5-1-2-1](https://cloud.githubusercontent.com/assets/8521654/19856391/24725dd6-9f71-11e6-8047-44736723d3ec.png)|
+|2. On the “Permissions” tab, click “Add Permission” and select “Add user permission…”, |![image](https://user-images.githubusercontent.com/8521654/183378062-d3c359cc-491a-4f5a-8737-0daf1d8f83a2.png)|
+|3. In the name field, type the name of the first user,|![image](https://user-images.githubusercontent.com/8521654/183378341-50974050-2ff8-4d6c-b64f-c0b40c08a3cd.png)|
+|5. Change the permission to “Add table” and save. **IMPORTANT** Please repeat this process for each user who will be working on harmonisation|![image](https://user-images.githubusercontent.com/8521654/183378543-e0089506-63e5-4dca-9656-b5ebc560b3e4.png)||
 
 ## Give Users Permissions to Edit Data Dictionary and View Summaries
 
