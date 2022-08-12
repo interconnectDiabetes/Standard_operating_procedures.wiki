@@ -32,5 +32,5 @@ These steps are performed from the command line
 When the containers have restarted, log back into Opal to check that the configuration has changed.
 |||
 |---|---|
-|1. Go to the Administration/R section and check that the R server is running,|![image](https://user-images.githubusercontent.com/8521654/184338654-2609bc28-7906-49fb-8079-b5e8ce177aeb.png|
+|1. Go to the Administration/R section and check that the R server is running,|![image](https://user-images.githubusercontent.com/8521654/184338654-2609bc28-7906-49fb-8079-b5e8ce177aeb.png)|
 |2. Go to the Administration/DataSHIELD section and check that the package(s) (versions) have changed on the default Profile. Check also that the Profile is available to all users (green indicator),|![image](https://user-images.githubusercontent.com/8521654/184358752-fddd808f-290a-4a68-a5af-32038e3c8f89.png)|
