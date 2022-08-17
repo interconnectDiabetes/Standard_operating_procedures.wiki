@@ -1,6 +1,6 @@
 # Overview
 
-This section explains how to update the DataSHIELD packages that are available to users. This is for deployments using docker-compose, **not** Coral.
+This section explains how to update the DataSHIELD packages that are available to users. This is for deployments using Coral, **not** docker-compose.
 
 The following steps will be explained:
 
@@ -8,7 +8,14 @@ The following steps will be explained:
 2. Edit the docker-compose.yml file and restart
 3. Verify the configuration
 
-Note that for data that is available in the SPSS, SAS or Stata formats, the dictionary and data can be contained in a single file. This reduces the amount of work that needs to be done. **Therefore we strongly recommend that you don't use the CSV format**
+Specifying a Custom DataSHIELD Version
+By default, every time Coral starts, the latest available version of DataSHIELD will be installed.
+
+If you wish to change this behaviour, you can modify the following environment variables in conf/stack.env:
+
+DS_REF: the GitHub reference from which to automatically install a specific DataSHIELD version whenever Coral starts (overwriting any previously installed version). If not set (which is the default), the latest available DataSHIELD version will be installed.
+Format: <github username>/<repository name>&ref=<commit/tag/branch name>
+SKIP_DS skips the installation of DataSHIELD when set to true (default is false). If set to true, DS_REF will simply be ignored.
 
 # Examine existing configuration
 
