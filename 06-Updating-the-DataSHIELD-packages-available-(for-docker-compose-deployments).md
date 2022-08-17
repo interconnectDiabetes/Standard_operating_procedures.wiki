@@ -8,8 +8,6 @@ The following steps will be explained:
 2. Edit the docker-compose.yml file and restart
 3. Verify the configuration
 
-Note that for data that is available in the SPSS, SAS or Stata formats, the dictionary and data can be contained in a single file. This reduces the amount of work that needs to be done. **Therefore we strongly recommend that you don't use the CSV format**
-
 # Examine existing configuration
 
 Log into Opal and use the following steps:
