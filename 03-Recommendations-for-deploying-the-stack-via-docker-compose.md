@@ -32,7 +32,7 @@ services:
     volumes:
       - /project folder/data:/data/db    
   rock1:
-    image: tombisho/surv-synth-med:latest
+    image: tombisho/surv-synth-med:v1.0.0
     environment:
       - ROCK_ID=default-1
       - ROCK_CLUSTER=default
