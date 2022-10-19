@@ -5,7 +5,7 @@ The reference guide for [deploying the stack via docker-compose](https://opaldoc
 version: '3'
 services:
   opal:
-    image: obiba/opal:latest
+    image: obiba/opal:4.5
     ports:
       - "8843:8443"
       - "8880:8080"
