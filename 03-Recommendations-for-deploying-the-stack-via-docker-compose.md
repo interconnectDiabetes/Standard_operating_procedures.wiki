@@ -1,3 +1,5 @@
+## Prerequisite - install docker-compose
+
 Installation of docker-compose is operating system dependent, and instructions can be found [here](https://docs.docker.com/engine/install/#server).
 
 The reference guide for [deploying the stack via docker-compose](https://opaldoc.obiba.org/en/dev/admin/installation.html#docker-image-installation) contains the bare minimum suitable for local sandboxing and experimentation. We suggest some additions to this for a longer term deployment. An example `docker-compose.yml` file with our recommendations is as follows:
