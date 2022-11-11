@@ -106,7 +106,7 @@ You should back up the `opal` and `data` folders using your preferred method.
 
 ## How are updates performed?
 Due to institutional variation, you should follow your own policy for updating the Operating System.
-If the `docker-compose.yml` file specifies the `:latest` tag then running `sudo docker pull -a` will update the images to the latest version. To have more control over the images used, a specific version tag can be specified in the `docker-compose.yml` file (e.g. `:v1.3.2`) and changed when required.
+The `docker-compose.yml` file specifies a tag (e.g. `:v1.3.2`) that defines the version of the application images. Changing the tag in the file and running `sudo docker pull -a` will update the images to the new version.
 
 We will contact you via email or Slack when containers need to be updated.
 
