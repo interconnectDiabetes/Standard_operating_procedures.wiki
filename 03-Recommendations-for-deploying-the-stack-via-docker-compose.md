@@ -45,6 +45,10 @@ services:
 The deployment can then be started with this command:
 `sudo docker-compose up -d`
 
+## Reverse proxy
+
+We recommend the use of a reverse proxy to manage traffic to the Docker containers. A potential set up for a [reverse proxy](https://opaldoc.obiba.org/en/dev/admin/configuration.html#reverse-proxy-configuration) is available. Note that these instructions use port `8443` which is Opal's default port: when using Docker the default is `8843`. Again, due to institutional variation we can't describe exactly how you do this, for example you may wish to use NGINX rather than Apache. 
+
 ## Should I use an SSL certificate?
 We recommend the use of an SSL certificate to fully protect access to your server. While it is possible to set up the certificate in Opal, it is easier to use a [reverse proxy](https://opaldoc.obiba.org/en/dev/admin/configuration.html#reverse-proxy-configuration). Note that these instructions use port `8443` which is Opal's default port: when using Docker the default is `8843`. Again, due to institutional variation we can't describe exactly how you do this, for example you may wish to use NGINX rather than Apache.
 
