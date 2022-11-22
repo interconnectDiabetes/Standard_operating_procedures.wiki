@@ -1,6 +1,6 @@
 ## Prerequisite - install docker engine and docker-compose
 
-Installation of docker-compose is operating system dependent. First you need to install the *docker engine* from the instructions [here](https://docs.docker.com/engine/install/#server). Then you will need the *docker-compose plugin* from the instructions [here](https://docs.docker.com/compose/install/linux/#install-using-the-repository).
+Installation of docker-compose is operating system dependent. First you need to install the *docker engine* from the instructions [here](https://docs.docker.com/engine/install/#server). Then you will need the *docker-compose standalone* from the instructions [here](https://docs.docker.com/compose/install/other/).
 
 ## docker-compose file
 The reference guide for [deploying the stack via docker-compose](https://opaldoc.obiba.org/en/dev/admin/installation.html#docker-image-installation) contains the bare minimum suitable for local sandboxing and experimentation. We suggest some additions to this for a longer term deployment. An example `docker-compose.yml` file with our recommendations is as follows:
