@@ -2,6 +2,24 @@
 
 Installation of docker-compose is operating system dependent. First you need to install the *docker engine* from the instructions [here](https://docs.docker.com/engine/install/#server). Then you will need the *docker-compose standalone* from the instructions [here](https://docs.docker.com/compose/install/other/).
 
+## Set up passwords
+Passwords should be removed from the `docker-compose.yml` file and secured in a separate file called `.env`. This file should only be accessible by appropriate users. For example, set the owner to `root` and the permissions to `400`:
+```
+sudo chown root .env
+sudo chmod 400 .env
+```
+Example `.env` file. Note that the `MONGO_USER` and `MONGO_INITDB_ROOT_USERNAME` must match, likewise for `MONGO_PASSWORD` and `MONGO_INITDB_ROOT_PASSWORD`:
+```
+ROCK_ADMINISTRATOR_PASSWORD=password
+ROCK_ADMINISTRATOR_NAME=administrator
+ROCK_ADMINISTRATOR_USER=administrator
+OPAL_ADMINISTRATOR_PASSWORD=password
+MONGO_USER=root
+MONGO_PASSWORD=password
+MONGO_INITDB_ROOT_USERNAME=root
+MONGO_INITDB_ROOT_PASSWORD=password
+```
+
 ## docker-compose file
 The reference guide for [deploying the stack via docker-compose](https://opaldoc.obiba.org/en/dev/admin/installation.html#docker-image-installation) contains the bare minimum suitable for local sandboxing and experimentation. We suggest some additions to this for a longer term deployment. An example `docker-compose.yml` file with our recommendations is as follows:
 ````
@@ -75,29 +93,7 @@ The use of the `docker` and `docker-compose` command **must** be restricted to u
 ## Which database, mongoDB or MySQL?
 While MySQL is more familiar to many, we recommend mongoDB as it is simpler to set up
 
-## Where do passwords go?
-Passwords should be removed from the `docker-compose.yml` file and secured in a separate file called `.env`. This file should only be accessible by appropriate users. For example, set the owner to `root` and the permissions to `400`:
-```
-sudo chown root .env
-sudo chmod 400 .env
-```
-Example `.env` file:
-```
-ROCK_ADMINISTRATOR_PASSWORD=password
-ROCK_ADMINISTRATOR_NAME=administrator
-ROCK_ADMINISTRATOR_USER=administrator
-MYSQL_ROOT_PASSWORD=password
-MYSQL_USER=opal
-MYSQL_PASSWORD=password
-OPAL_ADMINISTRATOR_PASSWORD=password
-MYSQL_DATABASE=opal
-MYSQLDATA_USER=opal
-MYSQLDATA_PASSWORD=password
-MONGO_USER=root
-MONGO_PASSWORD=password
-MONGO_INITDB_ROOT_USERNAME=root
-MONGO_INITDB_ROOT_PASSWORD=password
-```
+
 ## Can I change the passwords later?
 Technically this is possible but it is not easy. Therefore we recommend that you start with strong passwords that you keep indefinitely.
 
