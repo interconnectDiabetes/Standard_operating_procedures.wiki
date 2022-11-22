@@ -1,6 +1,24 @@
-## Prerequisite - install docker engine and docker-compose
+## Prerequisite - install docker engine and docker compose
 
-Installation of docker-compose is operating system dependent. First you need to install the *docker engine* from the instructions [here](https://docs.docker.com/engine/install/#server). Then you will need the *docker-compose standalone* from the instructions [here](https://docs.docker.com/compose/install/other/).
+Installation of docker-compose is operating system dependent. First you need to install the *docker engine* from the instructions [here](https://docs.docker.com/engine/install/#server). Then you will need the *docker-compose plug in* from the instructions [here](https://docs.docker.com/compose/install/linux/).
+
+## Recommended directory structure
+The exact location of the files is up to you, but the structure of the folder could look like this. Note that the `opal` and `data` folders are created automatically when the containers are started for the first time:
+```
+project
+│   docker-compose.yml   
+│   .env
+│ 
+└───opal
+│   │
+│   └───work
+│   └───fs
+│   └───...
+│   
+└───data
+    │   database files
+    │   ...
+```
 
 ## Set up passwords
 Passwords should be removed from the `docker-compose.yml` file and secured in a separate file called `.env`. This file should only be accessible by appropriate users. For example, set the owner to `root` and the permissions to `400`:
@@ -21,7 +39,11 @@ MONGO_INITDB_ROOT_PASSWORD=password
 ```
 
 ## docker-compose file
-The reference guide for [deploying the stack via docker-compose](https://opaldoc.obiba.org/en/dev/admin/installation.html#docker-image-installation) contains the bare minimum suitable for local sandboxing and experimentation. We suggest some additions to this for a longer term deployment. An example `docker-compose.yml` file with our recommendations is as follows:
+The reference guide for [deploying the stack via docker-compose](https://opaldoc.obiba.org/en/dev/admin/installation.html#docker-image-installation) contains the bare minimum suitable for local sandboxing and experimentation. We suggest some additions to this for a longer term deployment. An example `docker-compose.yml` file with our recommendations is shown below.
+
+**NOTE**
+You will need to change `project folder` to the location you set up in the section above:
+
 ````
 version: '3'
 services:
@@ -61,7 +83,7 @@ services:
       - ROCK_ADMINISTRATOR_PASSWORD=${ROCK_ADMINISTRATOR_PASSWORD}
 ````
 The deployment can then be started with this command:
-`sudo docker-compose up -d`
+`sudo docker compose up -d`
 
 ## Reverse proxy
 
@@ -70,25 +92,9 @@ We recommend the use of a reverse proxy to manage traffic to the Docker containe
 ## Should I use an SSL certificate?
 We recommend the use of an SSL certificate to fully protect access to your server. While it is possible to set up the certificate in Opal, it is easier to use a [reverse proxy](https://opaldoc.obiba.org/en/dev/admin/configuration.html#reverse-proxy-configuration). Note that these instructions use port `8443` which is Opal's default port: when using Docker the default is `8843`. Again, due to institutional variation we can't describe exactly how you do this, for example you may wish to use NGINX rather than Apache.
 
-## What does the directory structure look like?
-The exact location of the files is up to you, but the structure of the folder could look like this:
-```
-project
-│   docker-compose.yml   
-│   .env
-│ 
-└───opal
-│   │
-│   └───work
-│   └───fs
-│   └───...
-│   
-└───data
-    │   database files
-    │   ...
-```
+
 ## Who should be able to run Docker?
-The use of the `docker` and `docker-compose` command **must** be restricted to users with `sudo` rights. This should be the default when installing Docker and we recommend not changing this. If a user is able to run `docker` or `docker-compose` commands they will be able to completely access the containers and their data.
+The use of the `docker` and `docker-compose` command **must** be restricted to users with `sudo` rights. This should be the default when installing Docker and we recommend not changing this. If a user is able to run `docker` or `docker compose` commands they will be able to completely access the containers and their data.
 
 ## Which database, mongoDB or MySQL?
 While MySQL is more familiar to many, we recommend mongoDB as it is simpler to set up
