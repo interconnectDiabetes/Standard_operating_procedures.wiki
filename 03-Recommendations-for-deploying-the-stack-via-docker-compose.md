@@ -3,7 +3,7 @@
 Installation of docker-compose is operating system dependent. First you need to install the *docker engine* from the instructions [here](https://docs.docker.com/engine/install/#server). Then you will need the *docker-compose plug in* from the instructions [here](https://docs.docker.com/compose/install/linux/).
 
 ## Recommended directory structure
-The exact location of the files is up to you, but the structure of the folder could look like this. Note that the `opal` and `data` folders are created automatically when the containers are started for the first time:
+The exact location of the files is up to you, but you will need to create a folder to hold the `docker-compose.yml` file and `.env` file. The `opal` and `data` folders are created automatically when the containers are started for the first time. The structure of the folder could look like this:
 ```
 project
 │   docker-compose.yml   
@@ -94,11 +94,10 @@ We recommend the use of an SSL certificate to fully protect access to your serve
 
 
 ## Who should be able to run Docker?
-The use of the `docker` and `docker-compose` command **must** be restricted to users with `sudo` rights. This should be the default when installing Docker and we recommend not changing this. If a user is able to run `docker` or `docker compose` commands they will be able to completely access the containers and their data.
+The use of the `docker` and `docker compose` command **must** be restricted to users with `sudo` rights. This should be the default when installing Docker and we recommend not changing this. If a user is able to run `docker` or `docker compose` commands they will be able to completely access the containers and their data.
 
 ## Which database, mongoDB or MySQL?
 While MySQL is more familiar to many, we recommend mongoDB as it is simpler to set up
-
 
 ## Can I change the passwords later?
 Technically this is possible but it is not easy. Therefore we recommend that you start with strong passwords that you keep indefinitely.
