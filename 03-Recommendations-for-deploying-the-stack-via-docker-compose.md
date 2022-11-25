@@ -3,21 +3,17 @@
 Installation of docker-compose is operating system dependent. First you need to install the *docker engine* from the instructions [here](https://docs.docker.com/engine/install/#server). Then you will need the *docker-compose plug in* from the instructions [here](https://docs.docker.com/compose/install/linux/).
 
 ## Recommended directory structure
-The exact location of the files is up to you, but you will need to create a folder to hold the `docker-compose.yml` file and `.env` file. The `opal` and `data` folders are created automatically when the containers are started for the first time. The structure of the folder could look like this:
+The exact location of the files is up to you, but you will need to create a folder to hold the `docker-compose.yml` file and `.env` file. The `opal` folder is created automatically when the containers are started for the first time. The structure of the folder could look like this:
 ```
 project
 │   docker-compose.yml   
 │   .env
 │ 
 └───opal
-│   │
-│   └───work
-│   └───fs
-│   └───...
-│   
-└───data
-    │   database files
-    │   ...
+    │
+    └───logs
+    └───...
+
 ```
 
 ## Set up passwords
@@ -42,7 +38,7 @@ MONGO_INITDB_ROOT_PASSWORD=password
 The reference guide for [deploying the stack via docker-compose](https://opaldoc.obiba.org/en/dev/admin/installation.html#docker-image-installation) contains the bare minimum suitable for local sandboxing and experimentation. We suggest some additions to this for a longer term deployment. An example `docker-compose.yml` file with our recommendations is shown below.
 
 **NOTE**
-You will need to change `project folder` to the location you set up in the section above:
+You will need to change `project` folder to the location you set up in the section above:
 
 ````
 version: '3'
@@ -66,14 +62,15 @@ services:
       - ROCK_ADMINISTRATOR_USER=${ROCK_ADMINISTRATOR_USER}
       - ROCK_ADMINISTRATOR_PASSWORD=${ROCK_ADMINISTRATOR_PASSWORD}
     volumes:
-      - /project folder/opal:/srv
+      - opal_vol:/srv
+      - /project:/srv/logs # change project to something else
   mongo:
     image: mongo
     environment:
       - MONGO_INITDB_ROOT_USERNAME=${MONGO_INITDB_ROOT_USERNAME}
       - MONGO_INITDB_ROOT_PASSWORD=${MONGO_INITDB_ROOT_PASSWORD}
     volumes:
-      - /project folder/data:/data/db    
+      - mongo_vol:/data/db    
   rock1:
     image: tombisho/surv-synth-med:v1.0.0
     environment:
@@ -81,6 +78,10 @@ services:
       - ROCK_CLUSTER=default
       - ROCK_ADMINISTRATOR_NAME=${ROCK_ADMINISTRATOR_NAME}
       - ROCK_ADMINISTRATOR_PASSWORD=${ROCK_ADMINISTRATOR_PASSWORD}
+volumes:
+   opal_vol:
+   mongo_vol:
+
 ````
 The deployment can then be started with this command:
 `sudo docker compose up -d`
@@ -110,7 +111,13 @@ There may be concerns that passwords are held in plain text. The database contai
 To use docker secrets with docker compose there are 2 options. The first of these is to store the secrets (i.e. passwords) in files, and reference the file in your `docker-compose.yml` file. This is no more secure than the `.env` file method and requires you to manage multiple files instead of one. The second method requires docker to be run in swarm mode and then requires some complexity around reading in the file from `/run/secrets` to move the secret to an environment variable. See [here](https://medium.com/@adrian.gheorghe.dev/using-docker-secrets-in-your-environment-variables-7a0609659aab) for details.
 
 ## How are back ups made?
-You should back up the `opal` and `data` folders using your preferred method.
+The files that need to be backed up are stored in a directory named volumes inside the Docker data root.
+To check what your data root is, please run the following command:
+```
+sudo docker info --format='{{.DockerRootDir}}'
+```
+Unless you specified a different data root, your data root should be the default `/var/lib/docker`.
+Whatever your data root is, you only need to back up the `volumes` folder inside.
 
 ## How are updates performed?
 Due to institutional variation, you should follow your own policy for updating the Operating System.
