@@ -1,6 +1,6 @@
 ## Prerequisite - install docker engine and docker compose
 
-Installation of docker-compose is operating system dependent. First you need to install the *docker engine* from the instructions [here](https://docs.docker.com/engine/install/#server). Then you will need the *docker-compose plug in* from the instructions [here](https://docs.docker.com/compose/install/linux/).
+Installation of docker-compose is operating system dependent. First you need to install the *docker engine* from the instructions [here](https://docs.docker.com/engine/install/#server). Then you will need the *docker compose plug in* from the instructions [here](https://docs.docker.com/compose/install/linux/).
 
 ## Recommended directory structure
 The exact location of the files is up to you, but you will need to create a folder to hold the `docker-compose.yml` file and `.env` file. The `opal` folder is created automatically when the containers are started for the first time. The structure of the folder could look like this:
