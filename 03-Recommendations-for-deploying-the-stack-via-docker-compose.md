@@ -45,6 +45,7 @@ version: '3'
 services:
   opal:
     image: obiba/opal:4.5
+    restart: always
     ports:
       - "8843:8443"
       - "8880:8080"
@@ -66,6 +67,7 @@ services:
       - /project:/srv/logs # change project to something else
   mongo:
     image: mongo
+    restart:always
     environment:
       - MONGO_INITDB_ROOT_USERNAME=${MONGO_INITDB_ROOT_USERNAME}
       - MONGO_INITDB_ROOT_PASSWORD=${MONGO_INITDB_ROOT_PASSWORD}
@@ -73,6 +75,7 @@ services:
       - mongo_vol:/data/db    
   rock1:
     image: tombisho/surv-synth-med:v1.0.0
+    restart:always
     environment:
       - ROCK_ID=default-1
       - ROCK_CLUSTER=default
