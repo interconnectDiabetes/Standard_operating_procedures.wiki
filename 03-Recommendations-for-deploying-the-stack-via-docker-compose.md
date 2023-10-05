@@ -67,7 +67,7 @@ services:
       - /project:/srv/logs # change project to something else
   mongo:
     image: mongo
-    restart:always
+    restart: always
     environment:
       - MONGO_INITDB_ROOT_USERNAME=${MONGO_INITDB_ROOT_USERNAME}
       - MONGO_INITDB_ROOT_PASSWORD=${MONGO_INITDB_ROOT_PASSWORD}
